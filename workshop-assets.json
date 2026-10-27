@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "assets": {
+    "night": {
+      "path": "assets/workshop-night-07aed8f06e16.png",
+      "mime": "image/png",
+      "bytes": 2018848,
+      "sha256": "07aed8f06e16d2fbae766bae8ff66d57853968f8ad219f07dd3c018dfb50880c",
+      "purpose": "神秘复苏创意工坊场景主视觉"
+    }
+  }
+}
