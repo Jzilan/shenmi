@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "character": "杨间",
+  "sourcePortrait": "assets/prose-free-yangjian-694a704bf83b.png",
+  "transparent": true,
+  "poses": {
+    "standing": {
+      "path": "assets/satellite-pet-standing-f76ad752aa83.png",
+      "sha256": "f76ad752aa83e192f09ee5a6e0d6034e57a5577b37729f4a709b8648a27cdd1c",
+      "bytes": 2096107,
+      "width": 1024,
+      "height": 1536
+    },
+    "phone": {
+      "path": "assets/satellite-pet-phone-7f54df4b2dbc.png",
+      "sha256": "7f54df4b2dbc6889644c3e38c8ea352294b570e6943439fbb6a53f4537d5000d",
+      "bytes": 2050655,
+      "width": 1024,
+      "height": 1536
+    },
+    "peek": {
+      "path": "assets/satellite-pet-peek-dc8c1dd31a67.png",
+      "sha256": "dc8c1dd31a67bd9089b40aadfd071bd2f50dcfab193c528faaa46b6272e6a196",
+      "bytes": 1528409,
+      "width": 1536,
+      "height": 1024
+    },
+    "drag": {
+      "path": "assets/satellite-pet-drag-26f3a0426427.png",
+      "sha256": "26f3a042642716fb58ee36ac82f360293452c92d1c1868681149bae34ea2e86a",
+      "bytes": 1919962,
+      "width": 1024,
+      "height": 1536
+    }
+  }
+}
