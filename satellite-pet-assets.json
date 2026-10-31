@@ -32,5 +32,12 @@
       "width": 1024,
       "height": 1536
     }
+  },
+  "map": {
+    "path": "assets/satellite-map-a8832c447905.json",
+    "sha256": "a8832c4479057603631bbf0a6e7e05fbf60e85ba9614d911d0d7beb9707f0882",
+    "bytes": 2043006,
+    "format": "JSON string: base64 of gzip(map views JSON)",
+    "source": "cn-atlas 0.1.2, 372 prefectures"
   }
 }
