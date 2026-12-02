@@ -1,6 +1,6 @@
 {
   "schema": "smfs-portraits/1",
-  "method": "ImageGen原创肖像，全套半写实水粉与油彩",
+  "method": "ImageGen原创头像，正方形头肩像",
   "assetCount": 332,
   "peopleCount": 334,
   "people": [
@@ -2384,2325 +2384,2325 @@
       "path": "assets/portraits/smfs-person-001.webp",
       "width": 768,
       "height": 768,
-      "bytes": 94570,
-      "sha256": "ba4080175051b096a17205cff0740184947f2a274d75907588c1f7035f8c4ac3"
+      "bytes": 72066,
+      "sha256": "c97c5a5481518005b6baa1fc12bdb15445ae211ddbb151654afbff6cbe1edd6e"
     },
     "smfs-person-002": {
       "path": "assets/portraits/smfs-person-002.webp",
       "width": 768,
       "height": 768,
-      "bytes": 166222,
-      "sha256": "f2b292e7b5a9d4ac0cde8f34a07e33ab4ad92ceed1f1015bf7379297ab581418"
+      "bytes": 66842,
+      "sha256": "758174b89ef46b60fa389b20039149190c44c8a33d14309a3dd00134e9075be5"
     },
     "smfs-person-003": {
       "path": "assets/portraits/smfs-person-003.webp",
       "width": 768,
       "height": 768,
-      "bytes": 164032,
-      "sha256": "3074ae7fa1ca30798bdd818c1a0e36a4111d1bfc3c6971c3acc5fbced4abef19"
+      "bytes": 72182,
+      "sha256": "d2041952758623e46fc2308ebccfc46bdd54c13888b8847ff258c1b77541f0f2"
     },
     "smfs-person-004": {
       "path": "assets/portraits/smfs-person-004.webp",
       "width": 768,
       "height": 768,
-      "bytes": 102844,
-      "sha256": "6b1c7f73ebeea804c28b699f57aac4ac00ea2ce84365298a23750330782123b8"
+      "bytes": 71780,
+      "sha256": "ca6cfc77bebdc759c90fa934d99f513e93b86310d7e17b9cafffbcc1c169d313"
     },
     "smfs-person-005": {
       "path": "assets/portraits/smfs-person-005.webp",
       "width": 768,
       "height": 768,
-      "bytes": 92762,
-      "sha256": "a5386dd87390e497a380a3e688134e168623f11040850946715319c53d10894d"
+      "bytes": 65624,
+      "sha256": "87b2df9ae1cb14e45b8ef717410153e1a659910a543498d0c022aa27aac96f29"
     },
     "smfs-person-006": {
       "path": "assets/portraits/smfs-person-006.webp",
       "width": 768,
       "height": 768,
-      "bytes": 116022,
-      "sha256": "45d838d42d7dd640fd5a06312b02b3375ef98b732f9d304dd36fb3757398270e"
+      "bytes": 65624,
+      "sha256": "e85597f5a5022bf45f84534c459b0b68dcbfe87c5469d52d3005db3602b07c68"
     },
     "smfs-person-007": {
       "path": "assets/portraits/smfs-person-007.webp",
       "width": 768,
       "height": 768,
-      "bytes": 122104,
-      "sha256": "3dee8ccdb1b185ada2af6317f909c361a857dd9122b53414ef4bc1776ba14ed5"
+      "bytes": 60782,
+      "sha256": "14bbccc9e1d27cff3c7120cc3a438e875b833996e81d8b82203bb21736ecc16a"
     },
     "smfs-person-008": {
       "path": "assets/portraits/smfs-person-008.webp",
       "width": 768,
       "height": 768,
-      "bytes": 81840,
-      "sha256": "66db3b3cb1f5687c76bb3bff4777c9e8544a2ddc2118e581d8fc1ca7bbd37bae"
+      "bytes": 66212,
+      "sha256": "b6afef6b2500781329d41210b310cde3f82e8ffc004709e1a1aae04607f32730"
     },
     "smfs-person-009": {
       "path": "assets/portraits/smfs-person-009.webp",
       "width": 768,
       "height": 768,
-      "bytes": 126904,
-      "sha256": "9bb7867fdd741a773681c34e486d4ff31832ced72c2cbf58668fd786f7862c79"
+      "bytes": 74052,
+      "sha256": "2a10da094cfb26b471cecb7f825f790fb3aec21b4281af0094265eef8b0ed0bb"
     },
     "smfs-person-010": {
       "path": "assets/portraits/smfs-person-010.webp",
       "width": 768,
       "height": 768,
-      "bytes": 116738,
-      "sha256": "868f81294c4c78f031fc7ef011bf8c4e90c190b68a164de205e70543606f5289"
+      "bytes": 57822,
+      "sha256": "bba962995ff564e8b76696128beb29539dfea9446368d843ab7fb58a606d08ca"
     },
     "smfs-person-011": {
       "path": "assets/portraits/smfs-person-011.webp",
       "width": 768,
       "height": 768,
-      "bytes": 88966,
-      "sha256": "5f5d11b788df9d6e55ce324c1b423183c90c6471fcc4b1d39d45aa57199c3176"
+      "bytes": 75310,
+      "sha256": "679c2b11565db0b440f79b3229ae3c23db8950162ec2c2e1e82b3cda791e646b"
     },
     "smfs-person-012": {
       "path": "assets/portraits/smfs-person-012.webp",
       "width": 768,
       "height": 768,
-      "bytes": 163598,
-      "sha256": "b6f7f614ca5134ca2eb0e8ca6cfc14dd6e98019f91efb7ab0616a1b79a631f57"
+      "bytes": 88972,
+      "sha256": "8043387efdc6deef9f8269505e5d68b1a8521e151b35ff662e5069c7c7352c24"
     },
     "smfs-person-013": {
       "path": "assets/portraits/smfs-person-013.webp",
       "width": 768,
       "height": 768,
-      "bytes": 85842,
-      "sha256": "6d1bfe94bea16926591392e3447fff8ccaddf5767ca3000fd57a23311a7beed0"
+      "bytes": 71692,
+      "sha256": "b3a965de1582399b59720b5a9a243d58d7c1772a017a51f11be451c32beba414"
     },
     "smfs-person-014": {
       "path": "assets/portraits/smfs-person-014.webp",
       "width": 768,
       "height": 768,
-      "bytes": 100204,
-      "sha256": "6d978638fa262717fad1440ad18c0ed931e29edd62d474119bf51b52e3fbff3f"
+      "bytes": 85058,
+      "sha256": "c26131986c041dbea36b04fc7c94968d7813218fb89dcf3da02713a69c6e6574"
     },
     "smfs-person-015": {
       "path": "assets/portraits/smfs-person-015.webp",
       "width": 768,
       "height": 768,
-      "bytes": 100260,
-      "sha256": "c8bc403fffbf62f81ded3bb51fe44d6622a0796ffcb91527dbecbdc6dc2cf338"
+      "bytes": 83494,
+      "sha256": "0cfb49bc1461aae2dcb338d0e81987e1bd5748a36086fce8fac3e7e0231787f5"
     },
     "smfs-person-016": {
       "path": "assets/portraits/smfs-person-016.webp",
       "width": 768,
       "height": 768,
-      "bytes": 111806,
-      "sha256": "f255bb2ed470cc4004fe2ff9d4aaa1ac672fc6de7c8d76f80fcb519ad86ac908"
+      "bytes": 65102,
+      "sha256": "a9cf3d8fb079d081c6f8c2e772c6d1c9d38f09be6e08e991ca09a917834dda94"
     },
     "smfs-person-017": {
       "path": "assets/portraits/smfs-person-017.webp",
       "width": 768,
       "height": 768,
-      "bytes": 110380,
-      "sha256": "950ea8c149c9cda580026b093667a130a263ada203dd0616e8a760d98522585e"
+      "bytes": 78874,
+      "sha256": "dae83efe938ba58167b062011e00d4239be45cac8c256901c6cade125da13c74"
     },
     "smfs-person-018": {
       "path": "assets/portraits/smfs-person-018.webp",
       "width": 768,
       "height": 768,
-      "bytes": 64576,
-      "sha256": "267254e8bccd55f7c533c3dcdb1f3ad59bfee3df61397dc7ed87a779f77774d3"
+      "bytes": 62938,
+      "sha256": "eba40fb37c72b9eaf8fbcd059b208ea65b56817fe7c4a4314fe91f66b240fb11"
     },
     "smfs-person-019": {
       "path": "assets/portraits/smfs-person-019.webp",
       "width": 768,
       "height": 768,
-      "bytes": 86054,
-      "sha256": "9dca6420d2e7fbe460c8e1e57fd3187b31619ddd79910735ba112b25ff7f51a9"
+      "bytes": 78088,
+      "sha256": "46d403d154e18f4cdad81ef5f0f2175ad403222523038eaf94899901706e9cfc"
     },
     "smfs-person-020": {
       "path": "assets/portraits/smfs-person-020.webp",
       "width": 768,
       "height": 768,
-      "bytes": 96016,
-      "sha256": "803e1c05c2feced6b74818272bb28225ec929a19c8f7ee9b0888fac6a8554887"
+      "bytes": 79020,
+      "sha256": "0d360fba0dbd0750b3a3e22db93658888a3baf8668e9ba64c293eef750cf062f"
     },
     "smfs-person-021": {
       "path": "assets/portraits/smfs-person-021.webp",
       "width": 768,
       "height": 768,
-      "bytes": 81816,
-      "sha256": "563806052763ea9c66a7f7e9497a52d065277a7f857a6cb17c1ece5f973624a8"
+      "bytes": 75832,
+      "sha256": "45ed5f45a2a8cc2bf394c50ddb1ea679b0a09a3c1a55ecc04a8e53ec950c6af0"
     },
     "smfs-person-022": {
       "path": "assets/portraits/smfs-person-022.webp",
       "width": 768,
       "height": 768,
-      "bytes": 79586,
-      "sha256": "5dd1a640f0bf4616b05e477011dd1150b770930c59176e547ef0802e15241ffd"
+      "bytes": 67342,
+      "sha256": "0eae9fcc5ce28f62e07ac713895e89992af9bf5af6d3b937dbf11ab6c1f17ef3"
     },
     "smfs-person-023": {
       "path": "assets/portraits/smfs-person-023.webp",
       "width": 768,
       "height": 768,
-      "bytes": 103976,
-      "sha256": "98423d6d5b1d10705da269291880d92930a5aecb2ff10bce9f75c7009a0a6c08"
+      "bytes": 80322,
+      "sha256": "271dec3e126be5a5c7ba95366b0c69e566d07e52c132bb2f55170045e2c03bc5"
     },
     "smfs-person-024": {
       "path": "assets/portraits/smfs-person-024.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104716,
-      "sha256": "a7f72c00a5cde3885b49a4c8281bd3e661dfe1b6fc234c1cb65820bc8da0446c"
+      "bytes": 68790,
+      "sha256": "b3e5654095cc1a615b02470ef64832dd685c6ecd3c20cf2428575b8ae1d14702"
     },
     "smfs-person-025": {
       "path": "assets/portraits/smfs-person-025.webp",
       "width": 768,
       "height": 768,
-      "bytes": 76256,
-      "sha256": "fffeec4a50525213a27dbbae028e15d09b68aef57f6bd7eddd90cf4d9a694ca6"
+      "bytes": 71280,
+      "sha256": "c992344e27f36b22bde24c9b53cbbc42239a3efc22c4eba153886d4d73ed495a"
     },
     "smfs-person-026": {
       "path": "assets/portraits/smfs-person-026.webp",
       "width": 768,
       "height": 768,
-      "bytes": 85518,
-      "sha256": "1ebba52bf9ec04ba35d3b97d922cca3f89c5c6a573c424d34fa49f9d9af2cc0f"
+      "bytes": 69594,
+      "sha256": "865400a40ebf238cc7fbde7ffcaec81eea416939b4e340b909d82163aa66f3e9"
     },
     "smfs-person-027": {
       "path": "assets/portraits/smfs-person-027.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108076,
-      "sha256": "2cba8208b42db15f0020c3ddbe435e85c0d45c94a0830d629c5cd53ede76b736"
+      "bytes": 76694,
+      "sha256": "fb1286cbe9a258fd9ab9079002b072c4ac12cdc093fbc95e0102089f770bc333"
     },
     "smfs-person-028": {
       "path": "assets/portraits/smfs-person-028.webp",
       "width": 768,
       "height": 768,
-      "bytes": 103454,
-      "sha256": "f0860332ac029aa19702f5bfff8adc95fed52e5f1a29a52f6ad4139f21cbd2cf"
+      "bytes": 90052,
+      "sha256": "20a7af7c09ae4c477e4e98dcb71840e062f8ccc172ab8698812ee54a2b0fba9a"
     },
     "smfs-person-029": {
       "path": "assets/portraits/smfs-person-029.webp",
       "width": 768,
       "height": 768,
-      "bytes": 133010,
-      "sha256": "c7a4b6cedc3a4723bf1afc026259ca1877a34ff8f96fab5f989fb6c48a2c42ef"
+      "bytes": 88934,
+      "sha256": "cb8378e2206a88927f11daffc3cd93c261f54517e959e1cac70cfaaad86b3eb5"
     },
     "smfs-person-030": {
       "path": "assets/portraits/smfs-person-030.webp",
       "width": 768,
       "height": 768,
-      "bytes": 122766,
-      "sha256": "ff4e4455b7e73cb95ab28312371768be806f6f20b6fa59af2c81f01fa5804fee"
+      "bytes": 66408,
+      "sha256": "83bb52688023423670764a9f3c6367b15819719d12b85471c340d9693c23401f"
     },
     "smfs-person-031": {
       "path": "assets/portraits/smfs-person-031.webp",
       "width": 768,
       "height": 768,
-      "bytes": 119240,
-      "sha256": "7f039a37e627b48c573bec04715114033923697fd7653f0224342500838cd0ec"
+      "bytes": 83140,
+      "sha256": "366cf32fb495d7f390f7e12bec2473590e8a02bbaef2af4ad780f8e6bc5272aa"
     },
     "smfs-person-032": {
       "path": "assets/portraits/smfs-person-032.webp",
       "width": 768,
       "height": 768,
-      "bytes": 99836,
-      "sha256": "c1682660be3013664ebed447a3347233127021efff026268c071a75c80832829"
+      "bytes": 73388,
+      "sha256": "d9ee3c37d952adbe1802a39dd290d179888baff6711c74bbda56456ec0c4ef1d"
     },
     "smfs-person-033": {
       "path": "assets/portraits/smfs-person-033.webp",
       "width": 768,
       "height": 768,
-      "bytes": 155998,
-      "sha256": "b8f10d6b208bd98201de0732d11d1247adb879ac72c91322bf91648cd6f1a0f9"
+      "bytes": 82456,
+      "sha256": "2797050969651bacaf59ae9d02c53e1fb80f09ae11b0ca9084fd10bbe17e7f6a"
     },
     "smfs-person-034": {
       "path": "assets/portraits/smfs-person-034.webp",
       "width": 768,
       "height": 768,
-      "bytes": 77764,
-      "sha256": "a576195affed3dd0fe61ad7c10ee7ae58a7d5d754315d5c169f7924e5e320c75"
+      "bytes": 85360,
+      "sha256": "9b1232c0a60ab1ecf5070af73066889549a7a124b634d0a4e5c59cb0ecf3e3bc"
     },
     "smfs-person-035": {
       "path": "assets/portraits/smfs-person-035.webp",
       "width": 768,
       "height": 768,
-      "bytes": 105766,
-      "sha256": "71ccbf524e024e7447079221d441ee31132fdc384891451cfb264d8befaac633"
+      "bytes": 69638,
+      "sha256": "ccd1175ecd4c20896687c890e2324e4dc567da30971d65c34bb286298f24f1b2"
     },
     "smfs-person-036": {
       "path": "assets/portraits/smfs-person-036.webp",
       "width": 768,
       "height": 768,
-      "bytes": 69268,
-      "sha256": "2c6ce5d170a8c94982b77f3bed3b773bd652455af058b897656d9cd43195d234"
+      "bytes": 49706,
+      "sha256": "62de9464b117775c0f9f083c9a7e66597d710edfa2ecea30b84b0174989727c7"
     },
     "smfs-person-037": {
       "path": "assets/portraits/smfs-person-037.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104666,
-      "sha256": "1299f95668e56a10d7434d3bf1aa61da0dcfc97903a8b69eb1d76ebd72be1ec5"
+      "bytes": 72364,
+      "sha256": "76239b31bb96d87812ea3773961cd1611fff1b7b90f01c5c017971d80b078820"
     },
     "smfs-person-038": {
       "path": "assets/portraits/smfs-person-038.webp",
       "width": 768,
       "height": 768,
-      "bytes": 100746,
-      "sha256": "c970596511c3147bb4c415cd9da6465944cf4742492d12faee5c1360c4ecfb06"
+      "bytes": 71070,
+      "sha256": "fd846844c3fa12e9daf8d0771fd7537da4ec16e6cbb02eeb6061b3b902b646e5"
     },
     "smfs-person-039": {
       "path": "assets/portraits/smfs-person-039.webp",
       "width": 768,
       "height": 768,
-      "bytes": 113862,
-      "sha256": "98b576652a95d72549db40e9425b78e24f2e6616ac30c91b621f0896bfc08da8"
+      "bytes": 77640,
+      "sha256": "dbe3017e92299f9746340e80ebf6e08608ef090c434f78b61034bb6ae541057f"
     },
     "smfs-person-040": {
       "path": "assets/portraits/smfs-person-040.webp",
       "width": 768,
       "height": 768,
-      "bytes": 91460,
-      "sha256": "90782b417cfbc1db1c03dab78a7d05341b274fb9ce233c726a00ebed44dfc2c7"
+      "bytes": 71864,
+      "sha256": "527e9c02371576d9e15fca8d961885088edbfd2216e9e6dae662c540b41c7939"
     },
     "smfs-person-041": {
       "path": "assets/portraits/smfs-person-041.webp",
       "width": 768,
       "height": 768,
-      "bytes": 129046,
-      "sha256": "9a8c8650e932ec72772f75dbbd5a44d3a00b1e83e21872391dd49af329116b3a"
+      "bytes": 77674,
+      "sha256": "6c8d60537f1a8b7f514a5c1a307aac57b0e7f33fab3a0de9e978b6d20ae9ab6c"
     },
     "smfs-person-042": {
       "path": "assets/portraits/smfs-person-042.webp",
       "width": 768,
       "height": 768,
-      "bytes": 83702,
-      "sha256": "2eb26ae12fb79f9cff6d0310458041850291be0beeed961531638fb4d5bbd2ce"
+      "bytes": 93500,
+      "sha256": "e729f5ad2c85bc48c7201baaf76ddc3e90cdf6ae25fa979c0a9f3ca7c9e763a6"
     },
     "smfs-person-043": {
       "path": "assets/portraits/smfs-person-043.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118772,
-      "sha256": "02375d9e254a6bf300a2a81b80d3b739436c506d94405a6e7b4d503a994f0506"
+      "bytes": 79220,
+      "sha256": "c0e355335c89edf76bf81aa84c5b299f018784b9a9e88d4b888125f8cd590d75"
     },
     "smfs-person-044": {
       "path": "assets/portraits/smfs-person-044.webp",
       "width": 768,
       "height": 768,
-      "bytes": 99476,
-      "sha256": "a07b82bbb5aaa4b267168caf6146ede92e78f48c135064227ba47ff97c7f0183"
+      "bytes": 97388,
+      "sha256": "4e4414fd119ab6c71fddd100d6e20406069c1121a81ab0f8b128324f93c2d6fb"
     },
     "smfs-person-045": {
       "path": "assets/portraits/smfs-person-045.webp",
       "width": 768,
       "height": 768,
-      "bytes": 56960,
-      "sha256": "cb6291d029c072d67133f91a605c023e67865df2679b7e2e1c498a25770d8d36"
+      "bytes": 91192,
+      "sha256": "d8fdbc6b556caa6078b944c0b359e8aed8da692501726c2de4d59b66bc21f03a"
     },
     "smfs-person-046": {
       "path": "assets/portraits/smfs-person-046.webp",
       "width": 768,
       "height": 768,
-      "bytes": 163714,
-      "sha256": "93b8b9c4b127dd931f57662fa92d87d45ede81501b2c0dbaa7bd5fdd9ce9fe9c"
+      "bytes": 115414,
+      "sha256": "4e7168fcb6c98c312b962f715e8f14b6b1ad2a321c702f19166f02c657b35fb9"
     },
     "smfs-person-047": {
       "path": "assets/portraits/smfs-person-047.webp",
       "width": 768,
       "height": 768,
-      "bytes": 140958,
-      "sha256": "4d49052ed5adbefeb3886ca3a3f031a63b9d07daf8dd1a8e0a005b61600f362b"
+      "bytes": 79288,
+      "sha256": "27faee04b319dba28a8d4df06196b979d88a8ddeb02055d9b806f69b2305ec71"
     },
     "smfs-person-048": {
       "path": "assets/portraits/smfs-person-048.webp",
       "width": 768,
       "height": 768,
-      "bytes": 73214,
-      "sha256": "22a42cb854ec03301523f74cb1cf712bda351c78667b4bc22451dba3fddadb77"
+      "bytes": 68800,
+      "sha256": "4f8dddaa694a14555ab77da3067a5f5ec23b3c38462903cb743740ff8b1f83b0"
     },
     "smfs-person-049": {
       "path": "assets/portraits/smfs-person-049.webp",
       "width": 768,
       "height": 768,
-      "bytes": 84806,
-      "sha256": "d92aa43096bcd7568bd7c30bad8a12621965267fd18e8c5774b095729a50778a"
+      "bytes": 69522,
+      "sha256": "d3c7fa94869468ce92e5412dc8a57f0d02c06d08fe15d420477dd2d8350731de"
     },
     "smfs-person-050": {
       "path": "assets/portraits/smfs-person-050.webp",
       "width": 768,
       "height": 768,
-      "bytes": 131678,
-      "sha256": "8e87949f969645555632eb24d98e47839332dba958473860b6cebba5b99573f2"
+      "bytes": 94280,
+      "sha256": "d10696bb0244099878a057e7733ab05e99630278657d35e8a1c7f64bc1ee2590"
     },
     "smfs-person-051": {
       "path": "assets/portraits/smfs-person-051.webp",
       "width": 768,
       "height": 768,
-      "bytes": 102822,
-      "sha256": "aaaffad47c3d8b6f93a3184f6a79734f5f895dec7ef9a3cbe5ac9f48e3b00605"
+      "bytes": 75268,
+      "sha256": "901d8748e197151c5ee3b7931f8dcb3d7e31e0150593f42dc0097c649d468874"
     },
     "smfs-person-052": {
       "path": "assets/portraits/smfs-person-052.webp",
       "width": 768,
       "height": 768,
-      "bytes": 115028,
-      "sha256": "0c38a1c828ac4fd20714a563f622c73494c695cf3658875d40d6ef01a8c55b6a"
+      "bytes": 84896,
+      "sha256": "08b868f4634b0a48174022fe994d0a9044dd5484559106b76c295fc404dd3425"
     },
     "smfs-person-053": {
       "path": "assets/portraits/smfs-person-053.webp",
       "width": 768,
       "height": 768,
-      "bytes": 81408,
-      "sha256": "38ae6518f131dcbb255ee9db3640cba812b484f098d13a7ee9157bb908d97d56"
+      "bytes": 58982,
+      "sha256": "3a96052c4589fd5b9ffab1e2587ae18f33e6d0e9b07a870c2135f17ba831b072"
     },
     "smfs-person-054": {
       "path": "assets/portraits/smfs-person-054.webp",
       "width": 768,
       "height": 768,
-      "bytes": 116324,
-      "sha256": "99f76bc52648fb61600dc9e3fa504f6f134d55db45f8efa30d61ca91f0e7b995"
+      "bytes": 67722,
+      "sha256": "5d1f2ec0c1ff660c7c65637b67c68a0cbb3cd11ba7641827f67c66287a097eff"
     },
     "smfs-person-055": {
       "path": "assets/portraits/smfs-person-055.webp",
       "width": 768,
       "height": 768,
-      "bytes": 100544,
-      "sha256": "6d7ace4c8244f5b10bf7bf1f58c0f1c792ad058352d2ceff02854c96e46f67c1"
+      "bytes": 65310,
+      "sha256": "9ed1fc64450e95559961ab2ec52865fc23c8f95b173a5016edf0504baea331f3"
     },
     "smfs-person-056": {
       "path": "assets/portraits/smfs-person-056.webp",
       "width": 768,
       "height": 768,
-      "bytes": 101752,
-      "sha256": "e8b26b639322b0ec2e5c7630c09d5f12ba1840853d8e28c4487f18b2358006dc"
+      "bytes": 51540,
+      "sha256": "8ddf0cb3f4c1a6bca9a6559b2eb3808cae9ae61169a1a5454595d3f0c40d680f"
     },
     "smfs-person-057": {
       "path": "assets/portraits/smfs-person-057.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104588,
-      "sha256": "089b7e16d05fed79d0cf00ead401845dfbcbd5f4cc133a18c0cc26547ed6260a"
+      "bytes": 64752,
+      "sha256": "4435be5419f858c69ce968ebd4d706f602f3d75204b5d3953c92bab13b866b2f"
     },
     "smfs-person-058": {
       "path": "assets/portraits/smfs-person-058.webp",
       "width": 768,
       "height": 768,
-      "bytes": 115134,
-      "sha256": "e0690025d07d759d71058c7a3502ced8da6fbcc2e9db0f373c367098e6dc368a"
+      "bytes": 78858,
+      "sha256": "982e290d83e9ee954f7d3928b1ea225b25d3ab318958479826dbb5fd59238e29"
     },
     "smfs-person-059": {
       "path": "assets/portraits/smfs-person-059.webp",
       "width": 768,
       "height": 768,
-      "bytes": 53948,
-      "sha256": "00544062128ddb8809ec53f7234ba82e9f9af6e8c970726084de30f5be978692"
+      "bytes": 62604,
+      "sha256": "1aeab21a14c8b5f20cb343c6e4c8db79a3d07c3d576aa5bdaf7e1d4690078835"
     },
     "smfs-person-060": {
       "path": "assets/portraits/smfs-person-060.webp",
       "width": 768,
       "height": 768,
-      "bytes": 131110,
-      "sha256": "9f658c02f18b839ac9a09e6bda5ab25185d2c03d0b8e4247c6891f44b96ced37"
+      "bytes": 61098,
+      "sha256": "9e31f8a25852aab27b91d1b468b72a510f812238164428af7166fdd5b02af5c5"
     },
     "smfs-person-061": {
       "path": "assets/portraits/smfs-person-061.webp",
       "width": 768,
       "height": 768,
-      "bytes": 107350,
-      "sha256": "143ba6fa4b050aae0a6520583e1fa6bd667aa932d29a2eee4ec238f8dd4fbc70"
+      "bytes": 84400,
+      "sha256": "5afa31c7858061ede71176bf4d937f12e64d8a9105687159d46f139135fc0ae1"
     },
     "smfs-person-062": {
       "path": "assets/portraits/smfs-person-062.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108284,
-      "sha256": "fa7b822368bb551456c1dc883bbceac68abc820800ab791b20bd68fe484e78e4"
+      "bytes": 74336,
+      "sha256": "92fb2845228a26f7bbc13ee3dde1c61c9add7a56a8959c282a69ef9045432983"
     },
     "smfs-person-063": {
       "path": "assets/portraits/smfs-person-063.webp",
       "width": 768,
       "height": 768,
-      "bytes": 113468,
-      "sha256": "de5b11cc1ed72a5da291012d04d2d43feeedd34a5258b784d99d8df6fd43c9aa"
+      "bytes": 63910,
+      "sha256": "1051a3a08f22ff21a77264d3f0b3fc7ad3db429253976a5bfa205c4b930e7484"
     },
     "smfs-person-064": {
       "path": "assets/portraits/smfs-person-064.webp",
       "width": 768,
       "height": 768,
-      "bytes": 119614,
-      "sha256": "576a82a8b96a4cb96ddfda743c2f5e211fc6048932944828616af77fc5fa89c5"
+      "bytes": 87752,
+      "sha256": "5d47362b061fbad319d7101c5b4000de99b561d39f38517b0d772aeb37962d91"
     },
     "smfs-person-065": {
       "path": "assets/portraits/smfs-person-065.webp",
       "width": 768,
       "height": 768,
-      "bytes": 128620,
-      "sha256": "09388201d37abf4860350a482957af9d603793deda20df858d4309b452096dc4"
+      "bytes": 68850,
+      "sha256": "8ef45b54bfd1a1d620244f21cd1df32dad8796e270c7637b9c7373b0f2facd0c"
     },
     "smfs-person-066": {
       "path": "assets/portraits/smfs-person-066.webp",
       "width": 768,
       "height": 768,
-      "bytes": 122426,
-      "sha256": "36aabc93aa4bb2b62d0069e1f5cdd4b65195a68273e6b4a0989b5ec90853b2e9"
+      "bytes": 71896,
+      "sha256": "a833022f3a67174b9f06c3cfa479fb78541287688adf39da9ff8135fd700d668"
     },
     "smfs-person-067": {
       "path": "assets/portraits/smfs-person-067.webp",
       "width": 768,
       "height": 768,
-      "bytes": 127012,
-      "sha256": "35c26941707cbd84b461f05a41c8c0cbb08dc51cd021815ed60ffbf57e973464"
+      "bytes": 53048,
+      "sha256": "5ac84ccbbee951e0e66169e534288403178bb2b941c7a8e5d7940bf3f24e9d5c"
     },
     "smfs-person-068": {
       "path": "assets/portraits/smfs-person-068.webp",
       "width": 768,
       "height": 768,
-      "bytes": 125890,
-      "sha256": "315add79c82d9c60663caf09e6ff4751366164a73ac64a9dee843bf08138c7d9"
+      "bytes": 66800,
+      "sha256": "e8f7ef5040ce9a8739e1d521bef466506e1072d5aabefcdfb8b10f230a05aa5b"
     },
     "smfs-person-069": {
       "path": "assets/portraits/smfs-person-069.webp",
       "width": 768,
       "height": 768,
-      "bytes": 123400,
-      "sha256": "1cd44ced30f17d7d84d46568a708d2c377ce139245300de8b10074182bf2e32c"
+      "bytes": 67590,
+      "sha256": "0af37158757a031205dbc59203d92ee8fa66312ca639d14334187c0d3a984a80"
     },
     "smfs-person-070": {
       "path": "assets/portraits/smfs-person-070.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104296,
-      "sha256": "a7ddce0419f77868abef8d91be19e35a3e044d0c4d24552c40318cc37c809ab2"
+      "bytes": 57786,
+      "sha256": "db686d5e366022f4e5928ead5da22d88ee80dc883b6a9bedaaf2c148f762f3cd"
     },
     "smfs-person-071": {
       "path": "assets/portraits/smfs-person-071.webp",
       "width": 768,
       "height": 768,
-      "bytes": 97470,
-      "sha256": "b613134b6ee1401506d98910a2b4fc685fa659231cceeac00547fc1bdd337f93"
+      "bytes": 61858,
+      "sha256": "01e0b0e1a231de01b4a0cfc63d9ced6d4b086cd6df8e43ae28a8bbfe4ba36e09"
     },
     "smfs-person-072": {
       "path": "assets/portraits/smfs-person-072.webp",
       "width": 768,
       "height": 768,
-      "bytes": 87480,
-      "sha256": "04dd9bf5c9aa5e906457f3239188d7af536d86d6e99e479e86a8ea5aee9e24bc"
+      "bytes": 68906,
+      "sha256": "e68d96593d3bf8bddefab77302fa5ebfddb131eff1b9d8fbc16e9e29050e34bc"
     },
     "smfs-person-073": {
       "path": "assets/portraits/smfs-person-073.webp",
       "width": 768,
       "height": 768,
-      "bytes": 77016,
-      "sha256": "d46ebfcd2837fd07b2227671bce4367c97dd49facbc06c89186d243f9c47b2c2"
+      "bytes": 71770,
+      "sha256": "6f35f6319914b5411f72c0adac316582c66653759fcc2dfcea66a79a2c4f07e4"
     },
     "smfs-person-074": {
       "path": "assets/portraits/smfs-person-074.webp",
       "width": 768,
       "height": 768,
-      "bytes": 68630,
-      "sha256": "0fe9de93ee4f5f41fdfccf72b075c4fced13400e848b566dcd831dca844ffae6"
+      "bytes": 55262,
+      "sha256": "b953af78272dfb2a11e11d47fb44cd6180016289e0508e4dc7112780d5121195"
     },
     "smfs-person-075": {
       "path": "assets/portraits/smfs-person-075.webp",
       "width": 768,
       "height": 768,
-      "bytes": 110282,
-      "sha256": "62c8e018a2497d715b030f75cbae2c9b8e0aa10dae3a972c8c0a8be2a4854f11"
+      "bytes": 58834,
+      "sha256": "1f2170377ea1c6b449593e4c7e69c3f5f4fc94cf930cf11ec93e0a243b487c0e"
     },
     "smfs-person-076": {
       "path": "assets/portraits/smfs-person-076.webp",
       "width": 768,
       "height": 768,
-      "bytes": 91216,
-      "sha256": "01fe7c074e7bc221ddf273ceb8f65242cce62b75fb9bc6cfaddc2c261af9421f"
+      "bytes": 67314,
+      "sha256": "79194857c6808f88e3b6fb087eba7678b68be1a0758dcb521d4ec4f734d58203"
     },
     "smfs-person-077": {
       "path": "assets/portraits/smfs-person-077.webp",
       "width": 768,
       "height": 768,
-      "bytes": 78182,
-      "sha256": "4d94757eaa1455e0cb4fe73e7831007b38afc83ac4f3248f31251a71043ae684"
+      "bytes": 71470,
+      "sha256": "97a66813b3a479839ca5704ec503df840d39199f8210e06daaa85a8b9fa821b2"
     },
     "smfs-person-078": {
       "path": "assets/portraits/smfs-person-078.webp",
       "width": 768,
       "height": 768,
-      "bytes": 102578,
-      "sha256": "db0fec5c78e8eabcf2b12e80311a236f9686448ab08f187592eb38fff0917b30"
+      "bytes": 67454,
+      "sha256": "7c93190db6eed0be4a2ad14b444ab5a5f52dc8c374c92af68026fdb1df207381"
     },
     "smfs-person-079": {
       "path": "assets/portraits/smfs-person-079.webp",
       "width": 768,
       "height": 768,
-      "bytes": 117900,
-      "sha256": "2ed57bd20e0a9dd6d72190d8df89083aeb92192d7a2ee1a6e654dbb367245f02"
+      "bytes": 69666,
+      "sha256": "950b615fdc418303cabba647c6e6dd5b5aa1905f08a26ebc722ca5f60d52d85b"
     },
     "smfs-person-080": {
       "path": "assets/portraits/smfs-person-080.webp",
       "width": 768,
       "height": 768,
-      "bytes": 135650,
-      "sha256": "14a671591ef7a2049ec200b99f977007138a114fcb1a2491b0bc8dbea61c6dd3"
+      "bytes": 74980,
+      "sha256": "2599417e8317b4ece3a1ebcbd57b61e8278d062f24b093b867b7f194391352ba"
     },
     "smfs-person-081": {
       "path": "assets/portraits/smfs-person-081.webp",
       "width": 768,
       "height": 768,
-      "bytes": 80118,
-      "sha256": "ccd257eb5af60aa0480a8c943a80ec4c7ba42c0d50e7ed52fc461613e90ff1d0"
+      "bytes": 80242,
+      "sha256": "f4f4f5802d6366162b028ab695bd2974304813793ff216ac8f82d014dfeb47ff"
     },
     "smfs-person-082": {
       "path": "assets/portraits/smfs-person-082.webp",
       "width": 768,
       "height": 768,
-      "bytes": 151948,
-      "sha256": "552459edd0322731e6551b2b8f3476fd119b52e117d811579bc85ec825bea6de"
+      "bytes": 93408,
+      "sha256": "ab4f616be6babd8272a40ca2ed23d143703b02cdd66e61d48a47c0e3b9adfb42"
     },
     "smfs-person-083": {
       "path": "assets/portraits/smfs-person-083.webp",
       "width": 768,
       "height": 768,
-      "bytes": 89632,
-      "sha256": "15f170863f1c116fe9e4e81087aa9c7bb14ddbeb4975efcd3a1c8a9c8271fe56"
+      "bytes": 81842,
+      "sha256": "d8a27b04c80c9707c384b9747c7b15dc51c9e7a3f7054679694c3507c1627e46"
     },
     "smfs-person-084": {
       "path": "assets/portraits/smfs-person-084.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104672,
-      "sha256": "55951aa0f55c1d804a9de672009e0fa3ba85f3635c1b7735d87e288567cf464b"
+      "bytes": 71450,
+      "sha256": "813f033d0750f06ecfd15c2f4a085a0f93927cb80ef0657ae1789456e1ecd0cf"
     },
     "smfs-person-085": {
       "path": "assets/portraits/smfs-person-085.webp",
       "width": 768,
       "height": 768,
-      "bytes": 112454,
-      "sha256": "efe934700024ad5d3362780b5bdabf0428b003f9758fe99f23e3071aace05195"
+      "bytes": 77804,
+      "sha256": "dc5601c78c97de292c4568c3901375d96fbc0a7264b9150b7945f01f09c1e151"
     },
     "smfs-person-086": {
       "path": "assets/portraits/smfs-person-086.webp",
       "width": 768,
       "height": 768,
-      "bytes": 88136,
-      "sha256": "ba7c215543064e6d653f5c64469550d6beb1474f38a96938f58d00a25f7204e9"
+      "bytes": 79452,
+      "sha256": "36cfcd792ca25c5e085d06c9ffc148edadf05fa7e286a82dfa458145d3b16348"
     },
     "smfs-person-087": {
       "path": "assets/portraits/smfs-person-087.webp",
       "width": 768,
       "height": 768,
-      "bytes": 95676,
-      "sha256": "6d21b4cc601a19c5dabe73423b9983d386975ffd0342e3f4d8b3e8c06483489f"
+      "bytes": 62078,
+      "sha256": "dfe4fe49fea47a648091d1d7199eadbd0c9c45e421286acb835fa47e1a258724"
     },
     "smfs-person-088": {
       "path": "assets/portraits/smfs-person-088.webp",
       "width": 768,
       "height": 768,
-      "bytes": 124782,
-      "sha256": "da0d8fac40b186bad55b9a10daeaf0ec84dddc2b4791a20a41ccbb3e304e3886"
+      "bytes": 67774,
+      "sha256": "3f0d7b46502092861b89d461c67bd4a5b7fddefbfd17f9b30722c9c0c3be14d3"
     },
     "smfs-person-089": {
       "path": "assets/portraits/smfs-person-089.webp",
       "width": 768,
       "height": 768,
-      "bytes": 75006,
-      "sha256": "1bd171b5a3559455ac6e2488cd6ce970bd3b89b8a58a28d3a85506dfe8b6291b"
+      "bytes": 66238,
+      "sha256": "fef608a585ee7509f165f1ac5ad9e9fccae4314a7c6b41861ebf69556d971685"
     },
     "smfs-person-090": {
       "path": "assets/portraits/smfs-person-090.webp",
       "width": 768,
       "height": 768,
-      "bytes": 84516,
-      "sha256": "4b7dcc77c349d5fea64f0f6905bccdb3ad664dd77011a8bacc2fe6a3e5547bbd"
+      "bytes": 56790,
+      "sha256": "d387fa8e5fd0f52b0f5c86d4efcd8535c7cc769523bcf39d9018690e2c7ff616"
     },
     "smfs-person-091": {
       "path": "assets/portraits/smfs-person-091.webp",
       "width": 768,
       "height": 768,
-      "bytes": 80598,
-      "sha256": "fdf345eaf1420897b2eccff7eea8a17c675ec5286e6878209cf235b59ba17f71"
+      "bytes": 68418,
+      "sha256": "de6d9e443ad254461c72eefb93e3ad1ae8fe2f1e268cf230959b873796d1a600"
     },
     "smfs-person-092": {
       "path": "assets/portraits/smfs-person-092.webp",
       "width": 768,
       "height": 768,
-      "bytes": 98458,
-      "sha256": "b279df9c1c5ee21655290f3c895995cda12cae208bfb96fac4dfc4159a4ac7ab"
+      "bytes": 67414,
+      "sha256": "0e0d50151ed296468113e1b9d5c4eb7dbfd503305a4e0f4557522724a3e59681"
     },
     "smfs-person-093": {
       "path": "assets/portraits/smfs-person-093.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104906,
-      "sha256": "10b37f9e4ded0ac4a11bf160e3edfb7f8de3956f3b85712a3a22896ecbc3e526"
+      "bytes": 74034,
+      "sha256": "3fa2a98c97ca13983a01fc30d9d6cbb19f66c4f42fc9d646c316f9da779ff103"
     },
     "smfs-person-094": {
       "path": "assets/portraits/smfs-person-094.webp",
       "width": 768,
       "height": 768,
-      "bytes": 73718,
-      "sha256": "f6551879b14149db39aeb35b91a0c4127260a3d2dc95a026866772af9d15d37a"
+      "bytes": 62076,
+      "sha256": "b41a8d753f28b4123311905901272b804ebca29c2a8b0c2e6dfcef1e10dba054"
     },
     "smfs-person-095": {
       "path": "assets/portraits/smfs-person-095.webp",
       "width": 768,
       "height": 768,
-      "bytes": 87798,
-      "sha256": "30cdde7015064a7b595c14af98f0be2f6f88b2f38b05271fc2f3cc340f7b272a"
+      "bytes": 69198,
+      "sha256": "c6fa49a841a13de52051bc55b63adc0cb0563bb59e3cee4f1402cc1ce6f4b1c9"
     },
     "smfs-person-096": {
       "path": "assets/portraits/smfs-person-096.webp",
       "width": 768,
       "height": 768,
-      "bytes": 98542,
-      "sha256": "30076fd1e17cb29b32cb2c9409e736df60ec39ef769b90c286d4eaa1b7f3c81a"
+      "bytes": 91698,
+      "sha256": "3a2dacc0748f032995a7f296e1e2a94ccee0b97e689e048ef12e896162f8570c"
     },
     "smfs-person-097": {
       "path": "assets/portraits/smfs-person-097.webp",
       "width": 768,
       "height": 768,
-      "bytes": 98546,
-      "sha256": "cba33a499b1070cc79330a6554b97572c72ac788b97b375ab1e190704113284b"
+      "bytes": 64968,
+      "sha256": "66cc38778bb599493c25d470576ec2042e7c8448ce55ea76467c7b9ed70386a5"
     },
     "smfs-person-098": {
       "path": "assets/portraits/smfs-person-098.webp",
       "width": 768,
       "height": 768,
-      "bytes": 97136,
-      "sha256": "c85935408dab26b50a5c0bec204edd7b4d715453886941304038748300faa81a"
+      "bytes": 66096,
+      "sha256": "878cd37cb676d07a35e025c5e6ac120fc51c3f91753398f3529ec34e0cc3fb02"
     },
     "smfs-person-099": {
       "path": "assets/portraits/smfs-person-099.webp",
       "width": 768,
       "height": 768,
-      "bytes": 92944,
-      "sha256": "70fb82b08d012a376c52590b0b4769d21ec545fc3c0c0ab472d7d8601fea783d"
+      "bytes": 72260,
+      "sha256": "906a7526a08e312f7f1d575fbea43c4a70e5b69af782d4448ad2288ee150701f"
     },
     "smfs-person-100": {
       "path": "assets/portraits/smfs-person-100.webp",
       "width": 768,
       "height": 768,
-      "bytes": 136556,
-      "sha256": "ff400ff1ee3e1759b6e99900a66fba9ad6261a9bad723b4e8411e62817065716"
+      "bytes": 86694,
+      "sha256": "c78554c10832a76a9b0f35158548176047437bc4eecbd7ac424b163342d169ab"
     },
     "smfs-person-101": {
       "path": "assets/portraits/smfs-person-101.webp",
       "width": 768,
       "height": 768,
-      "bytes": 96600,
-      "sha256": "d11070e4d20b4c743d9d9c9797a1763fdd07a88bc962cc58376673a6e975e40d"
+      "bytes": 70486,
+      "sha256": "11101c1bea2ad5c5aa69ff2b2db204e5196cc90a9b3bd02d46599edd094f1354"
     },
     "smfs-person-102": {
       "path": "assets/portraits/smfs-person-102.webp",
       "width": 768,
       "height": 768,
-      "bytes": 103210,
-      "sha256": "371d1bd346a048a04a202a7b50acca2e3924169c45302a71539720b86c35610e"
+      "bytes": 72706,
+      "sha256": "02544ad4a5cc26649b686986bf237b75d1b574854fd42629c0065bbbbb817f33"
     },
     "smfs-person-103": {
       "path": "assets/portraits/smfs-person-103.webp",
       "width": 768,
       "height": 768,
-      "bytes": 95682,
-      "sha256": "37bcf2c8102340c334168c54512638af4c0e44c7fbb17fdd504335e34f7dcfc0"
+      "bytes": 69270,
+      "sha256": "81ad12ac40767b1dfb405449e468a3b23c4f2993778db6afa5815aab8febdcf3"
     },
     "smfs-person-104": {
       "path": "assets/portraits/smfs-person-104.webp",
       "width": 768,
       "height": 768,
-      "bytes": 179906,
-      "sha256": "362cbc8dfe764d31610568714cba1b04678ff55296fb0fa08bc88308bb689328"
+      "bytes": 94910,
+      "sha256": "cb19816a05489c6c61902462811ffabf6d777bee3fca62f62f651c256b5c191b"
     },
     "smfs-person-105": {
       "path": "assets/portraits/smfs-person-105.webp",
       "width": 768,
       "height": 768,
-      "bytes": 81594,
-      "sha256": "187e151c653fcd5794d14876753c9216fba0311cfecb4a6c1dab82ffd3ccf914"
+      "bytes": 59652,
+      "sha256": "a513d959e0a2d0f9a3d889cbdb2c8352accc6af709745c630f2fcab92a8abcd3"
     },
     "smfs-person-106": {
       "path": "assets/portraits/smfs-person-106.webp",
       "width": 768,
       "height": 768,
-      "bytes": 153502,
-      "sha256": "86c2f04180f950ec1968c7fe534e8d6357589787fea96a5817c5e31218f9cde6"
+      "bytes": 61798,
+      "sha256": "770cf93ac0433e6a70241011a370e2d238fc1ec836a3f7fc27c88c2bf085c0ad"
     },
     "smfs-person-107": {
       "path": "assets/portraits/smfs-person-107.webp",
       "width": 768,
       "height": 768,
-      "bytes": 86544,
-      "sha256": "444d3701d54ae6f061b6a6d421c31bacd3c01ebb9b6c4c94c8b5fefb6a1e4965"
+      "bytes": 67914,
+      "sha256": "2390a0104d2a0a95c3ee53e03fcded2fb0d9551a48134cbf17e1a4d53c7acdc0"
     },
     "smfs-person-108": {
       "path": "assets/portraits/smfs-person-108.webp",
       "width": 768,
       "height": 768,
-      "bytes": 141904,
-      "sha256": "80c1f82b63811e9677faa08ab2178c273eab2600b2908ce313e0eea46a72f3d6"
+      "bytes": 86576,
+      "sha256": "45e6c9ceba8823fd57593ab2fee20f1030e6400674b02fadb0fac0323de0d38a"
     },
     "smfs-person-109": {
       "path": "assets/portraits/smfs-person-109.webp",
       "width": 768,
       "height": 768,
-      "bytes": 102886,
-      "sha256": "f2c10fd42b3586408e5820060114f72f1db5a07ab4311fd714a30dcb6505234e"
+      "bytes": 74222,
+      "sha256": "b3f6757f5e80336bf89f8e8b6abd71540042828ce86669f59d090d167a00bef5"
     },
     "smfs-person-110": {
       "path": "assets/portraits/smfs-person-110.webp",
       "width": 768,
       "height": 768,
-      "bytes": 92142,
-      "sha256": "6b9180d68706384524c4bd42efe6b274f990d42c09568d67b17d4d2429b98647"
+      "bytes": 73014,
+      "sha256": "f110349cedd37c3ec7c8aa94a63b5061b6745b88d4870d0666215575df5504cc"
     },
     "smfs-person-111": {
       "path": "assets/portraits/smfs-person-111.webp",
       "width": 768,
       "height": 768,
-      "bytes": 144604,
-      "sha256": "64dfaa7dadab3a4f035fb3e434d4ff16a28ac149ef30075d6a964e9568ed3d70"
+      "bytes": 80426,
+      "sha256": "67791ce1816b67311dfc8b18583739f155623a98ff00a296d36be52d4f735b77"
     },
     "smfs-person-112": {
       "path": "assets/portraits/smfs-person-112.webp",
       "width": 768,
       "height": 768,
-      "bytes": 105780,
-      "sha256": "d901f8239538cdd5dc075681f5b466304f80d75a62cdbc3ffb512fbb2475f779"
+      "bytes": 91358,
+      "sha256": "d7c53d0451bafa868d955046f04c6f6a14766f41318261646740888638bf351e"
     },
     "smfs-person-113": {
       "path": "assets/portraits/smfs-person-113.webp",
       "width": 768,
       "height": 768,
-      "bytes": 149016,
-      "sha256": "6a9186e7ce9537b6b87e46733d9c42d57ef226cfb4d24dc41ec7c69b208ece31"
+      "bytes": 89136,
+      "sha256": "ffab718505d0ffee08bf97bf0ea4ef3e8b1967f4af77107596b7bba7f7553090"
     },
     "smfs-person-114": {
       "path": "assets/portraits/smfs-person-114.webp",
       "width": 768,
       "height": 768,
-      "bytes": 91600,
-      "sha256": "656ed9f48a548dedf57c445447b78dae2eb1b8fd8c2b37a413aa404650c1b603"
+      "bytes": 68966,
+      "sha256": "758a620e68a1fbf545f8c8d037b785ba0cada79764498dffaac213cbb1029e4f"
     },
     "smfs-person-115": {
       "path": "assets/portraits/smfs-person-115.webp",
       "width": 768,
       "height": 768,
-      "bytes": 100232,
-      "sha256": "90338afd74f67b949a31671aeca58fef32404910fe5b2324ab925c5c6ba828b5"
+      "bytes": 72350,
+      "sha256": "e91287a543882421942b06eeb7de9827badab990e387ea7780618761805bf98b"
     },
     "smfs-person-116": {
       "path": "assets/portraits/smfs-person-116.webp",
       "width": 768,
       "height": 768,
-      "bytes": 117020,
-      "sha256": "166ffed8ecedeb0743a592f2338aad4d5d397ffd70263a11f5c9ff6049886df3"
+      "bytes": 69244,
+      "sha256": "e4af3100c6e5c86b357835310ee04272c195fa516ce0418945af05ffa549a31e"
     },
     "smfs-person-117": {
       "path": "assets/portraits/smfs-person-117.webp",
       "width": 768,
       "height": 768,
-      "bytes": 117958,
-      "sha256": "c6f9963f6268c2bf247ee94b5705ab6de2b8b171b53f600d4c9ead59ad6ff12e"
+      "bytes": 64594,
+      "sha256": "c55e2209da7a5678f77bcd5efb468af160b17d26235a860fc8732c944c43fd17"
     },
     "smfs-person-118": {
       "path": "assets/portraits/smfs-person-118.webp",
       "width": 768,
       "height": 768,
-      "bytes": 101842,
-      "sha256": "e6ad7f095f6ad5ae3ccb1b46439be1fd533e507b9c9a1c734fc194aa24cd4889"
+      "bytes": 55820,
+      "sha256": "179e0b700b59b6e7f956dbf76631a0f770eba764d4e8fba9c2cf473cb8c202de"
     },
     "smfs-person-119": {
       "path": "assets/portraits/smfs-person-119.webp",
       "width": 768,
       "height": 768,
-      "bytes": 84414,
-      "sha256": "2e70368d49dc55641f15c20601ffc350af08399184b47e57b28b2c2eb3a2dbaf"
+      "bytes": 66196,
+      "sha256": "858af58bb8ebff121b3305243757ec77632236f093cb830d538baa87e097ceb3"
     },
     "smfs-person-120": {
       "path": "assets/portraits/smfs-person-120.webp",
       "width": 768,
       "height": 768,
-      "bytes": 134236,
-      "sha256": "9057a1f4f18e862b8d2a23c200cb446b14d7b1385c2061352c2ec6419d2fb762"
+      "bytes": 88258,
+      "sha256": "1a027517eaa7f0582b301a48cca27baf840c7e4987f194514396fd10c3b43a75"
     },
     "smfs-person-121": {
       "path": "assets/portraits/smfs-person-121.webp",
       "width": 768,
       "height": 768,
-      "bytes": 112192,
-      "sha256": "69d48e157b6f68cbbeb78273b9da09928c59d786820c89b6e0d50858db74094b"
+      "bytes": 51468,
+      "sha256": "442022f4364dbf14512b146598d092369359ca869e50c92bfa19b92a77e806e0"
     },
     "smfs-person-122": {
       "path": "assets/portraits/smfs-person-122.webp",
       "width": 768,
       "height": 768,
-      "bytes": 107214,
-      "sha256": "e6a4745c7bcfe6d38eb8ea058dbfb437860d8df60fcde6813fa6ee38c030ad1e"
+      "bytes": 71202,
+      "sha256": "db944ccfd782762afc7c152212afd36094e8f931a5699e65917346da5c3f9118"
     },
     "smfs-person-123": {
       "path": "assets/portraits/smfs-person-123.webp",
       "width": 768,
       "height": 768,
-      "bytes": 109840,
-      "sha256": "6a3c93d92d0f86d993056a70852ce934c0c27bc38806086d999473a1992a6935"
+      "bytes": 65468,
+      "sha256": "1a8d2c7b49afcae264878a2ccf8ccbfc8a004d26f0e4e5aa38d350f439533c15"
     },
     "smfs-person-124": {
       "path": "assets/portraits/smfs-person-124.webp",
       "width": 768,
       "height": 768,
-      "bytes": 115808,
-      "sha256": "61e9d019a132cd7d260d3ee3e414bb11a02f6408df2dcacee5e06c8f410bf12b"
+      "bytes": 72148,
+      "sha256": "25f6cf665f02c6becf6b3b2fbfd410e04d864e82f36abea63571bc890db5741e"
     },
     "smfs-person-125": {
       "path": "assets/portraits/smfs-person-125.webp",
       "width": 768,
       "height": 768,
-      "bytes": 130544,
-      "sha256": "88f378a8515b45c6d63c9f05655aca4589f3b2f24ae001448386374a9d334bc5"
+      "bytes": 67356,
+      "sha256": "6cd711b3cf99ff205fa12145c39f52d17f299c9851bb6fbd6f0c721c4744861b"
     },
     "smfs-person-126": {
       "path": "assets/portraits/smfs-person-126.webp",
       "width": 768,
       "height": 768,
-      "bytes": 131828,
-      "sha256": "f051f21ec4983a5c85a64da248aa54f40253ca44bd9f9d3b7d478989c89ef428"
+      "bytes": 64514,
+      "sha256": "3508e1bce985d41c2dbf57ea31535d18c53c37b7b4f4c5fc239289caa4bd63d4"
     },
     "smfs-person-127": {
       "path": "assets/portraits/smfs-person-127.webp",
       "width": 768,
       "height": 768,
-      "bytes": 91820,
-      "sha256": "646d7f49f1cbbe3b193354b96a9c2772a6b73e749883f67aa657b8661906eeef"
+      "bytes": 63296,
+      "sha256": "09a343a87d01d63b68aabb174be2e4804bd4d94e60cceb591e825ea072e93dec"
     },
     "smfs-person-128": {
       "path": "assets/portraits/smfs-person-128.webp",
       "width": 768,
       "height": 768,
-      "bytes": 96782,
-      "sha256": "49703f8a9627c9f464596358d25b1f59edf8f44b12fd0e0bd83dece2302b898c"
+      "bytes": 71102,
+      "sha256": "278461be48ac3da8e55d2856c7a67e9b364c3a50d753233e913a89f976c78dbc"
     },
     "smfs-person-129": {
       "path": "assets/portraits/smfs-person-129.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93338,
-      "sha256": "0eeb9efd5c8686ab0fdaed60424599fee5f70b283bf90bf39052497dfc5cb245"
+      "bytes": 75480,
+      "sha256": "630e53e25e201b330f9b6713021800135f38efa0b2fdbb9ce272f49402cef9f2"
     },
     "smfs-person-130": {
       "path": "assets/portraits/smfs-person-130.webp",
       "width": 768,
       "height": 768,
-      "bytes": 175660,
-      "sha256": "cfddc043e8febc6467ab4ec56bd0222b82b5fadf6748a3aa5ca08e6658d2700f"
+      "bytes": 76132,
+      "sha256": "24d87182294a59c9724a3bb33ce33fc5783724e603621edbe76df1b56547e369"
     },
     "smfs-person-131": {
       "path": "assets/portraits/smfs-person-131.webp",
       "width": 768,
       "height": 768,
-      "bytes": 116862,
-      "sha256": "14914fa368fb7617340a271cdb828d2a2e8d63a55e19d042790d8fd7468f8b36"
+      "bytes": 58952,
+      "sha256": "a2297daf8c60c0b00a0aa0656c4e74fc5654a34770d035c6cebc3a5f6605870e"
     },
     "smfs-person-132": {
       "path": "assets/portraits/smfs-person-132.webp",
       "width": 768,
       "height": 768,
-      "bytes": 128248,
-      "sha256": "17542cacdc43f32b6ba23e74b6c9976aa3ba15769352b810bf1f94325d0451d8"
+      "bytes": 72192,
+      "sha256": "2871b11e8ba61028c92a28b5bc3847fe97e117f086c319d183aee4a2d82e1358"
     },
     "smfs-person-133": {
       "path": "assets/portraits/smfs-person-133.webp",
       "width": 768,
       "height": 768,
-      "bytes": 142118,
-      "sha256": "b09a1e6e210ab77a16cfec00b2c973ffa96fc2bef77ae4f52cacec3b7bd2c4d6"
+      "bytes": 94726,
+      "sha256": "b8741ce3be83c1f8cf78564190e71ac225a9222cbc6cc0310bf59b6c77ef8788"
     },
     "smfs-person-134": {
       "path": "assets/portraits/smfs-person-134.webp",
       "width": 768,
       "height": 768,
-      "bytes": 85400,
-      "sha256": "1d1b9a5ba90bb46c2e097e1f5fe8f21ce4592f2a8defa9b983a45495606e66fa"
+      "bytes": 73758,
+      "sha256": "de8473fc4b2f55eb11329937fb3cd3e3d1bfb0d6d064ca65b90e1d2452c27a0d"
     },
     "smfs-person-135": {
       "path": "assets/portraits/smfs-person-135.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93188,
-      "sha256": "1415cfc0ea547fafac246b899d93c49792428e4d28c2d9b77727e7aecd1aa4a8"
+      "bytes": 70104,
+      "sha256": "da584796ad4ee4fc96567cc8335f102194a8f3cde497909a1855170f547482c8"
     },
     "smfs-person-136": {
       "path": "assets/portraits/smfs-person-136.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118774,
-      "sha256": "e8aa436f9344a0ebe617764b63a0ad43c3e75b4b8ae70cfd44b7a3b9556368b3"
+      "bytes": 62066,
+      "sha256": "cc9685b6c942c1dda005380f13f1aaea2710bd19f188537bc915ebfc849184b9"
     },
     "smfs-person-137": {
       "path": "assets/portraits/smfs-person-137.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93928,
-      "sha256": "36971d39d93e0656acb9f68da03f89655e4dccc21fca7c2eaa343da9389a56a9"
+      "bytes": 62056,
+      "sha256": "becad431241f9e21eb0fcf26eadf80c62af529dec8e9ec8a10c4bf0c4b4866b9"
     },
     "smfs-person-138": {
       "path": "assets/portraits/smfs-person-138.webp",
       "width": 768,
       "height": 768,
-      "bytes": 147058,
-      "sha256": "46fe9c87b63becf8e9fcbc1d8b74c35a332e23119cc5bc480dea26dc85e17226"
+      "bytes": 88842,
+      "sha256": "ac322619f0c5913d338c44a3f7376f98fc25d3ca903ef44d53e8ddcd96ff79dc"
     },
     "smfs-person-139": {
       "path": "assets/portraits/smfs-person-139.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104932,
-      "sha256": "5ae2c0821aedee7ab5c28baaa3dcdd2588ddb1c08d67c7faafdea95d2b0760d9"
+      "bytes": 75428,
+      "sha256": "b972979dd15b938b0411a7fd834ca1a759a419fd530f24ade214bc3cd61636dd"
     },
     "smfs-person-140": {
       "path": "assets/portraits/smfs-person-140.webp",
       "width": 768,
       "height": 768,
-      "bytes": 146740,
-      "sha256": "7716c6c629fb0a664e49ac8d20fbaa017ecfbae438cab2555c375628d0cc159a"
+      "bytes": 98368,
+      "sha256": "857271238f4ae7dcc69afa73883220640c5dce03414d3cc6f5e9b1a9ddd22147"
     },
     "smfs-person-141": {
       "path": "assets/portraits/smfs-person-141.webp",
       "width": 768,
       "height": 768,
-      "bytes": 116354,
-      "sha256": "e03e41196a9e6c8d3697083e7c91244a91f9eb5d1d5cf82e0299c8c8349f7a51"
+      "bytes": 63386,
+      "sha256": "6e00a78fac0670540d67c2ccedf8a177588c1d71898766cc0bf62961acada874"
     },
     "smfs-person-142": {
       "path": "assets/portraits/smfs-person-142.webp",
       "width": 768,
       "height": 768,
-      "bytes": 151124,
-      "sha256": "9da243a6c912a6cd54437fd5384b6eb7be9b005a11d9e2ae79693e2a4124ee31"
+      "bytes": 69170,
+      "sha256": "bd911d34d28b9db98ca19b6fd1dc1ea4ceb8c6a165f789a2b19d6b57032c758b"
     },
     "smfs-person-143": {
       "path": "assets/portraits/smfs-person-143.webp",
       "width": 768,
       "height": 768,
-      "bytes": 80692,
-      "sha256": "4ef4dd9d4c06d9356f8896a189e0f510ebfc9a1c95a12f34b37d8684747196ed"
+      "bytes": 72916,
+      "sha256": "dba4bc6adc39dbe36055caa201a5a529193315d272d700869e4bd26478408ebe"
     },
     "smfs-person-144": {
       "path": "assets/portraits/smfs-person-144.webp",
       "width": 768,
       "height": 768,
-      "bytes": 88532,
-      "sha256": "ee3d79ff2ea8b22945528632a7f36de87a494f12e9e3826bd8e951c5e11f76fa"
+      "bytes": 67140,
+      "sha256": "59d215d42dcffd043af3bc98728a7d5fd585df8ccffada416befcdd91758a13d"
     },
     "smfs-person-145": {
       "path": "assets/portraits/smfs-person-145.webp",
       "width": 768,
       "height": 768,
-      "bytes": 111168,
-      "sha256": "7e0f57284c303d4e200c63f3bc7b97624ed1373c270ee3b8dd47877b006766d0"
+      "bytes": 73088,
+      "sha256": "28a4b7e9ef628c67972bd5826da2fb328c86bc8a55c34796f13573079cfc5cb1"
     },
     "smfs-person-146": {
       "path": "assets/portraits/smfs-person-146.webp",
       "width": 768,
       "height": 768,
-      "bytes": 143412,
-      "sha256": "320e1d1183bb32075ee8da35a88bb0bc16c567a67062c76304cfb0a00230ed77"
+      "bytes": 70364,
+      "sha256": "6268e8f93eff6ec5382d2a6472c1ca9968186867ebfb2b56cde3ac2b9cb1db2b"
     },
     "smfs-person-147": {
       "path": "assets/portraits/smfs-person-147.webp",
       "width": 768,
       "height": 768,
-      "bytes": 99620,
-      "sha256": "2fce53c5651923a2c0444fc9768af63d7fcbc319d62d06604866881abcb210c5"
+      "bytes": 65714,
+      "sha256": "36ebbd7a4168dd41914786a018df8d565b297f4b95223219daf8ba4971b3b580"
     },
     "smfs-person-148": {
       "path": "assets/portraits/smfs-person-148.webp",
       "width": 768,
       "height": 768,
-      "bytes": 89804,
-      "sha256": "57da6d1dc54d172ba1364f3f4f7b0c4bf2584078b1b5e88e767c92fbfc227c1b"
+      "bytes": 66862,
+      "sha256": "da0c2128929a06b70dfdb02582bc887e287cf9968ba2119089d07b2d5793b046"
     },
     "smfs-person-149": {
       "path": "assets/portraits/smfs-person-149.webp",
       "width": 768,
       "height": 768,
-      "bytes": 95696,
-      "sha256": "cdf4301f887f026a6e47adeebcf501dd2959452d2f1b9ea0b74f48e0d2b1f8a0"
+      "bytes": 75110,
+      "sha256": "a65ee83db3442370dc56dfc9caaea92e50b5d0531ae1a746ce34b0491bc74f51"
     },
     "smfs-person-150": {
       "path": "assets/portraits/smfs-person-150.webp",
       "width": 768,
       "height": 768,
-      "bytes": 148176,
-      "sha256": "cc133bdb16ab923a3109e97d32fbcae064146a72eef2ee36c2388ff2903936be"
+      "bytes": 83998,
+      "sha256": "b0347a1224425357291b91c5a3188befff171a28b50491daef41801cbbc845bb"
     },
     "smfs-person-151": {
       "path": "assets/portraits/smfs-person-151.webp",
       "width": 768,
       "height": 768,
-      "bytes": 82908,
-      "sha256": "3715dca224ab9d3358f3f1a77dfb31d9392186bcbea004a16b86ed872881ef82"
+      "bytes": 66322,
+      "sha256": "6574d4cb34ad79edecc02d6bbc0eeaf5cdb37ea2ac97a0ba48960d0caa6a8dab"
     },
     "smfs-person-152": {
       "path": "assets/portraits/smfs-person-152.webp",
       "width": 768,
       "height": 768,
-      "bytes": 115682,
-      "sha256": "03dcbb16be59d41943f558e805458d992a9b6420c50c63f0047fe78c53e2e18e"
+      "bytes": 70390,
+      "sha256": "fb745a3fe66bb30cfdc0f40fde99b87f46041d31b44c8262c4b0a114895ca45a"
     },
     "smfs-person-153": {
       "path": "assets/portraits/smfs-person-153.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93840,
-      "sha256": "0f757b13a5e7301435bcf95ecedd5945eabae2cbc719763e83bcf1a6d5ff8446"
+      "bytes": 71424,
+      "sha256": "0b61876895a4369785241998fbcc6e715d7f67608523f9e8bd018568b0e2298b"
     },
     "smfs-person-154": {
       "path": "assets/portraits/smfs-person-154.webp",
       "width": 768,
       "height": 768,
-      "bytes": 84070,
-      "sha256": "c45d2b3ada7b4e37e9eedad6de98ac7472cfdee766288d60cee9614900e6270f"
+      "bytes": 69138,
+      "sha256": "ce2ba306ae5c493f02365379cca01c850ab351d210f5ddf5c1b45a37682e01e2"
     },
     "smfs-person-155": {
       "path": "assets/portraits/smfs-person-155.webp",
       "width": 768,
       "height": 768,
-      "bytes": 156066,
-      "sha256": "d36d3b14e1d1f0fa4b2fe46fab0efda669180e519ad5144d1ec5f7ddeb73b27e"
+      "bytes": 87710,
+      "sha256": "2cf897cca847e306558abef87197fe17e45409d9e3cdd2b7f8a56d8d6d70b726"
     },
     "smfs-person-156": {
       "path": "assets/portraits/smfs-person-156.webp",
       "width": 768,
       "height": 768,
-      "bytes": 135258,
-      "sha256": "f82d28e207f1541689ff46115f6536135b67000116f201d3189eec0f147478a0"
+      "bytes": 76220,
+      "sha256": "157b08bab1d8968472c10dbb2e49dda045c07629f7deb92637223b2eef000f3d"
     },
     "smfs-person-157": {
       "path": "assets/portraits/smfs-person-157.webp",
       "width": 768,
       "height": 768,
-      "bytes": 122762,
-      "sha256": "1098b6a6dc469bd0410de77809476b5f75978579db1866c40a6562f83774b041"
+      "bytes": 82592,
+      "sha256": "dea989586b397b1783c616110f4ca354717d2c464477c11dc69a6a60b1713329"
     },
     "smfs-person-158": {
       "path": "assets/portraits/smfs-person-158.webp",
       "width": 768,
       "height": 768,
-      "bytes": 122896,
-      "sha256": "bebecfb13d6cc5427dc29cee21f89e3c7fe3d8bab35a1f29b62db8bffd3acfd6"
+      "bytes": 76326,
+      "sha256": "81bafd966a5866e49162ea62d651f4f4a5189bb2d42e41f7a130e3fd426e647c"
     },
     "smfs-person-159": {
       "path": "assets/portraits/smfs-person-159.webp",
       "width": 768,
       "height": 768,
-      "bytes": 132604,
-      "sha256": "0594f7689029b42081363dffcc20cb64b7924f4a27f571fd801a9d3c605367f9"
+      "bytes": 82492,
+      "sha256": "ad1ba3834a2795b137e0526d2f479c75409583c70c0afc98ba302aaa0d0ed022"
     },
     "smfs-person-160": {
       "path": "assets/portraits/smfs-person-160.webp",
       "width": 768,
       "height": 768,
-      "bytes": 121328,
-      "sha256": "000ae2180ffc67e03eeeb4c832cb5db88b56cffbd6021022d1db008c45385b4f"
+      "bytes": 60174,
+      "sha256": "b0ff34799cc774f2066e86e718f761559cf79422f981d19a699c22c0365f89f7"
     },
     "smfs-person-161": {
       "path": "assets/portraits/smfs-person-161.webp",
       "width": 768,
       "height": 768,
-      "bytes": 129754,
-      "sha256": "c555adea964de80ff041c615ca3b9986b9178603b5c33c4680df4cdaca8a7b73"
+      "bytes": 75980,
+      "sha256": "744b5a037d7e4bef4895fbee8590bdba552a19ba0bdda0f8852ba68c94c511d3"
     },
     "smfs-person-162": {
       "path": "assets/portraits/smfs-person-162.webp",
       "width": 768,
       "height": 768,
-      "bytes": 103064,
-      "sha256": "7c58ebe1114f18c28a3a5b120d578d7c422a98ec4bcfb593d05997ecefa7ddea"
+      "bytes": 73848,
+      "sha256": "e16835f62fb536be9926e580e357e82096d545cadd5f80db2fc981ed00a50315"
     },
     "smfs-person-163": {
       "path": "assets/portraits/smfs-person-163.webp",
       "width": 768,
       "height": 768,
-      "bytes": 90276,
-      "sha256": "91e2c285f486a639f0b82fe950329aabd9df3c53ebd6264b2dd9fed56430b8d6"
+      "bytes": 62886,
+      "sha256": "cc80cbdb641306e238cf8a7ac2fe72c04ebd2b28332884f4d5b57bc63ca51b57"
     },
     "smfs-person-164": {
       "path": "assets/portraits/smfs-person-164.webp",
       "width": 768,
       "height": 768,
-      "bytes": 83828,
-      "sha256": "75b63c9f52a56bfcf439501ff17e24dc6c46713a8499d604c6b7da3eaf9aa42f"
+      "bytes": 73642,
+      "sha256": "8ca0f2e8a3ca3cb10fcf405d0ad6903e607cae81480608b966a671d7bea4f65f"
     },
     "smfs-person-165": {
       "path": "assets/portraits/smfs-person-165.webp",
       "width": 768,
       "height": 768,
-      "bytes": 95800,
-      "sha256": "9884ef02610c05b63a1d46bde063046c9f621b413b850e9924cf4e5f7ba62109"
+      "bytes": 66136,
+      "sha256": "9fe0708d87beacb307271c5ee43b3990447b7fc607e9453698d6a7f126ac8a5a"
     },
     "smfs-person-166": {
       "path": "assets/portraits/smfs-person-166.webp",
       "width": 768,
       "height": 768,
-      "bytes": 113806,
-      "sha256": "0042870a237e13d5f0042447d0cee95c1cc9864d06625d5a68280cab8cf6e979"
+      "bytes": 64772,
+      "sha256": "ae61fbf2ad0f0e16dd893867dce17ced6446d0210aff210952aecc2d3f1f3ce9"
     },
     "smfs-person-167": {
       "path": "assets/portraits/smfs-person-167.webp",
       "width": 768,
       "height": 768,
-      "bytes": 153920,
-      "sha256": "c8dfb49a3e5879e4632cfd6b4c1a6286c311b94ef325ac9b170efa04291b8e71"
+      "bytes": 93422,
+      "sha256": "10e55890918de81ba1606525a8d010f13a436c330eec005d35d0fabe837c151e"
     },
     "smfs-person-168": {
       "path": "assets/portraits/smfs-person-168.webp",
       "width": 768,
       "height": 768,
-      "bytes": 119912,
-      "sha256": "af197f2513fcf750d4a21a93fbf7df3b9ba49a38cc6fe0993cd7e12810d741fd"
+      "bytes": 65198,
+      "sha256": "00162de6fdf0b29202441021aa15deff877e675a87076d667e6f752d71f37dd8"
     },
     "smfs-person-169": {
       "path": "assets/portraits/smfs-person-169.webp",
       "width": 768,
       "height": 768,
-      "bytes": 89244,
-      "sha256": "d62b3b0e8e9e1c970d3fc4faae22e4b1ed2d9395bd71a274c59cd1d55dfd150f"
+      "bytes": 60610,
+      "sha256": "7a382e322df8267bc8762e0cb0f803da45e8b98937f79b2972443f1cacd480cc"
     },
     "smfs-person-170": {
       "path": "assets/portraits/smfs-person-170.webp",
       "width": 768,
       "height": 768,
-      "bytes": 80886,
-      "sha256": "e7e41e43f3dbd6e5a065a107a0c7edf02a5513f58572e40542c305580583b649"
+      "bytes": 63232,
+      "sha256": "8d5e645f86911a0a898ce0965ea1060bcae8b5574ca6f39660a98fe4f9e8baab"
     },
     "smfs-person-171": {
       "path": "assets/portraits/smfs-person-171.webp",
       "width": 768,
       "height": 768,
-      "bytes": 82918,
-      "sha256": "b1c0a269aac699a683d47004a09a9e2fb6275c2417f483cebddbd6e6868f9539"
+      "bytes": 71068,
+      "sha256": "ac451aea7bfca730bcf1788e4a6ff15a88d51ffa53b4a7f166686daa0bab42ea"
     },
     "smfs-person-172": {
       "path": "assets/portraits/smfs-person-172.webp",
       "width": 768,
       "height": 768,
-      "bytes": 100662,
-      "sha256": "2daf3e871352b17a93bb59d375b8e662c1f326a783709c63b9fc550f5ec6afa3"
+      "bytes": 65572,
+      "sha256": "4d4e96f28bb2492ee10d2abc8f70a9c9316d81c4c2441a55dfe7aa7ae7d10793"
     },
     "smfs-person-173": {
       "path": "assets/portraits/smfs-person-173.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108710,
-      "sha256": "e1f4d7ffc5b5b915e0978b2c982f0af73d5a0a6fbb3eccb37d50337ee2a8a924"
+      "bytes": 68540,
+      "sha256": "598a47c61e290e524a7f0446e36deb0f12fd3e417aa84bc5658489b75ae4b074"
     },
     "smfs-person-174": {
       "path": "assets/portraits/smfs-person-174.webp",
       "width": 768,
       "height": 768,
-      "bytes": 124462,
-      "sha256": "f29a3a9c57c95ada22b54d5a44dcd22c391c1a4e18f552e4ea7d5b94d2b2517b"
+      "bytes": 75908,
+      "sha256": "3a3d1111da1521bf2ce57ec43c114b7643091ca4e9e25767b528356443d96f87"
     },
     "smfs-person-175": {
       "path": "assets/portraits/smfs-person-175.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118404,
-      "sha256": "36756de3abc9e0e5a9074eb8b0c9053cbc50d0b032cd1821b201ea350b58a08a"
+      "bytes": 87808,
+      "sha256": "d08034712b6fb5e336d93ef1b647406a1857317b72bc9374594f23839935c0ea"
     },
     "smfs-person-176": {
       "path": "assets/portraits/smfs-person-176.webp",
       "width": 768,
       "height": 768,
-      "bytes": 92478,
-      "sha256": "17178f486fd6150d12c78962ce2d30d5efa1b6f1353927c78d227c3bbb1da5c9"
+      "bytes": 66056,
+      "sha256": "9190200b9af365128273835ca00de49e6c0b6d0255e415d902c35f41880bf64b"
     },
     "smfs-person-177": {
       "path": "assets/portraits/smfs-person-177.webp",
       "width": 768,
       "height": 768,
-      "bytes": 115062,
-      "sha256": "836fe0656ebd098db4bc585c7a18fba91e8e1bc87b1f70e6b27a87e7494d955d"
+      "bytes": 83096,
+      "sha256": "65c6d459ec573d079fbb0a0b4ed9168a86b5cd3ea44ff89cd9c89d1470661140"
     },
     "smfs-person-178": {
       "path": "assets/portraits/smfs-person-178.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108454,
-      "sha256": "e8c899d8dd27f6846d31c926fe5a3a936cbd32edd9b0add4dc19f4307b7af367"
+      "bytes": 73592,
+      "sha256": "85cf3ed3bf3688cd2b665528eec377caee0b9d0fb230916d0fe6b9ccb3f788ad"
     },
     "smfs-person-179": {
       "path": "assets/portraits/smfs-person-179.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93330,
-      "sha256": "93a2b599de947e890391cef6480783f02fdaee791fc245f6c4254820712a8c24"
+      "bytes": 68586,
+      "sha256": "54537bbb40e6fb6e22a581a2296f0067c9e7aa09f37a0138abf0ebce79aa5a2a"
     },
     "smfs-person-180": {
       "path": "assets/portraits/smfs-person-180.webp",
       "width": 768,
       "height": 768,
-      "bytes": 99992,
-      "sha256": "601b0019ec2ab1fb7f8252e32dce6e548ca6af10bfe68eaba2e5c73516dbd3dd"
+      "bytes": 39748,
+      "sha256": "de933cecf3c43b8b54896df96bfdf0ab51469b08364bb05034e2c113d96dbb6c"
     },
     "smfs-person-181": {
       "path": "assets/portraits/smfs-person-181.webp",
       "width": 768,
       "height": 768,
-      "bytes": 110668,
-      "sha256": "142e3f3d682777fb051cc7b0551849625024d3efe81134fde7d6fed6cb4e6442"
+      "bytes": 65726,
+      "sha256": "13e7806c6d7fd3db3a17be03c7b45307e68b6e6cb4797771f5a3a46370139b95"
     },
     "smfs-person-182": {
       "path": "assets/portraits/smfs-person-182.webp",
       "width": 768,
       "height": 768,
-      "bytes": 71110,
-      "sha256": "b07667f6f72df72f6c494e734786db0e354134c055781aac061c52c6121d8570"
+      "bytes": 65926,
+      "sha256": "5fa909612654c3711ff82f6cd28469b1f7dcfa2598498aeedb6d9b9391cc3717"
     },
     "smfs-person-183": {
       "path": "assets/portraits/smfs-person-183.webp",
       "width": 768,
       "height": 768,
-      "bytes": 88322,
-      "sha256": "9a1817a349ac38300fc4a52bcb66928c16d1054418b0ce8237466fc83c7cad5d"
+      "bytes": 74240,
+      "sha256": "7a3e3849c445db244f4888725ef6e0cc05423222d94b92eaa9c55c8b928b4379"
     },
     "smfs-person-184": {
       "path": "assets/portraits/smfs-person-184.webp",
       "width": 768,
       "height": 768,
-      "bytes": 109152,
-      "sha256": "75d938fa973669c23c782d3f09c1bbc4fbfa7935eac25913da1565f412febcac"
+      "bytes": 74000,
+      "sha256": "97fdc90ffa5c27b8b886d1fc64630c07bb618ddbe86919c77ee9530b6bba787a"
     },
     "smfs-person-185": {
       "path": "assets/portraits/smfs-person-185.webp",
       "width": 768,
       "height": 768,
-      "bytes": 123946,
-      "sha256": "9aaa0a8ba12c88a7aae1bb7a67c7661f59db57bb630afe4ac517c22872ecc4a3"
+      "bytes": 77076,
+      "sha256": "94b70f035ec5fd48e76a173a036a06bd97515ca6811ab700cc8deb0227f7ebe0"
     },
     "smfs-person-186": {
       "path": "assets/portraits/smfs-person-186.webp",
       "width": 768,
       "height": 768,
-      "bytes": 151116,
-      "sha256": "96b65315ddb9c2a33b2997a862e0386bd606148051a3df4e6ad270ba3a46568e"
+      "bytes": 76062,
+      "sha256": "57dc70d92bdd8ecdd21cc235216069d76fe4c055dc593c179de1fc8e4a5755d5"
     },
     "smfs-person-187": {
       "path": "assets/portraits/smfs-person-187.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108550,
-      "sha256": "db94d5aaff64219c396aeece504bb48a4c5b2a35331fbe08ef8462175725b365"
+      "bytes": 71298,
+      "sha256": "5973f440234bb963306533b2dbcd409636472a96031692475edbb430a5cf2748"
     },
     "smfs-person-188": {
       "path": "assets/portraits/smfs-person-188.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118510,
-      "sha256": "3061a21bc3c776b920002f3742bcdbb5e11ac5ee02991b9cc46411054a2b15bf"
+      "bytes": 76980,
+      "sha256": "5c999378a63177f621be0c02978f07547cdab942b28cd8c9b39b3f5dc381fbc2"
     },
     "smfs-person-189": {
       "path": "assets/portraits/smfs-person-189.webp",
       "width": 768,
       "height": 768,
-      "bytes": 90144,
-      "sha256": "17218552949049f6144d221d4033866a00e63441d0ecf40b14caf13a60123a3f"
+      "bytes": 77382,
+      "sha256": "924349520e4fd1b7ce74360c24bda346eba34d6358895bbcfbc67947e63f1076"
     },
     "smfs-person-190": {
       "path": "assets/portraits/smfs-person-190.webp",
       "width": 768,
       "height": 768,
-      "bytes": 122178,
-      "sha256": "c30d11a56c50c52ec4eaf2e4c18bf13f688104f5d9a590a7b92d55ef4563b2db"
+      "bytes": 71730,
+      "sha256": "87dcedca3baca56c255c2abe146d344868cb504b3d4d603394ba80bb2a87b4aa"
     },
     "smfs-person-191": {
       "path": "assets/portraits/smfs-person-191.webp",
       "width": 768,
       "height": 768,
-      "bytes": 135476,
-      "sha256": "383d70172b69a3021dbff247453c4310d2d5440e758bcbe700d7e198bc44ef26"
+      "bytes": 67642,
+      "sha256": "ea7abfb49abe1296b92a8dd274de935b566dbec62a8dc34e24d9b72ef8b93579"
     },
     "smfs-person-192": {
       "path": "assets/portraits/smfs-person-192.webp",
       "width": 768,
       "height": 768,
-      "bytes": 117770,
-      "sha256": "9c43aecf0cd452188fdaedab6a1fd100cfc30227209b8e514382c3da92e8b2ee"
+      "bytes": 67500,
+      "sha256": "700072d4ba46ae0eed9a94bc34ea4cbeab36e477bb1711f2972f647d3d79ce3f"
     },
     "smfs-person-193": {
       "path": "assets/portraits/smfs-person-193.webp",
       "width": 768,
       "height": 768,
-      "bytes": 162458,
-      "sha256": "065748740e5f96f8c5efdbc6e6547c7b1d44fdf8ec702be82d2eae6a93a4f4ca"
+      "bytes": 75076,
+      "sha256": "0e7c4a81710d89bd4e98654b88e1d0795ef14a829b5d5502aac489f5bcabd907"
     },
     "smfs-person-194": {
       "path": "assets/portraits/smfs-person-194.webp",
       "width": 768,
       "height": 768,
-      "bytes": 134032,
-      "sha256": "fa8b02359cd5fb5727535585010f77249e87c2a9017eb3d704ce341a1a8dc3a9"
+      "bytes": 78308,
+      "sha256": "e429a7e37a170d4bb5cec78a9f9e9515a102f2e1dd21dd630a817711e1aec4e6"
     },
     "smfs-person-195": {
       "path": "assets/portraits/smfs-person-195.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108550,
-      "sha256": "335e7eda788b7226f7d3b9770c2fd1bd05a28ea76b633217f15de9e8e0cb34ae"
+      "bytes": 71572,
+      "sha256": "e34c7c2854e34f62a51f735bc48ae2c3ac3f27e95379f297c61d61f97a39c9d3"
     },
     "smfs-person-196": {
       "path": "assets/portraits/smfs-person-196.webp",
       "width": 768,
       "height": 768,
-      "bytes": 114412,
-      "sha256": "17928d005effa4e23c8514244a1b2c20ef19aef27dabaf8601cdfa3d85b3c9b9"
+      "bytes": 67216,
+      "sha256": "2b1d4d59d28790a255aacfb218e1ba903cbd449657c34ce5ad6f38e96f6fee1a"
     },
     "smfs-person-197": {
       "path": "assets/portraits/smfs-person-197.webp",
       "width": 768,
       "height": 768,
-      "bytes": 95338,
-      "sha256": "a8904f6ee59a71ffe71cdb9efddb9ad22570d15d110165aada9caa74eb61270e"
+      "bytes": 70766,
+      "sha256": "1efa7eff1f13def330055fab00c4eab3f6e093db734046038397f46a162064d2"
     },
     "smfs-person-198": {
       "path": "assets/portraits/smfs-person-198.webp",
       "width": 768,
       "height": 768,
-      "bytes": 147640,
-      "sha256": "72cb0579e4842f22cf747f99e739c00d885d4a1649631feb324b72dce37e38d0"
+      "bytes": 66416,
+      "sha256": "45f565f762daea8757869e65d714f1e1d394d8dd3ddd1660ce8d241b1e838e55"
     },
     "smfs-person-199": {
       "path": "assets/portraits/smfs-person-199.webp",
       "width": 768,
       "height": 768,
-      "bytes": 81170,
-      "sha256": "b37f8db89a3ffe70f19297316a7dd6b33a60d6266e52cd6c6bdbee4fec82b86d"
+      "bytes": 71818,
+      "sha256": "2351348f1fb285aee418e955ac0ea41d3845fed7aba87b834064c711cc5ed665"
     },
     "smfs-person-200": {
       "path": "assets/portraits/smfs-person-200.webp",
       "width": 768,
       "height": 768,
-      "bytes": 115124,
-      "sha256": "eff02aa326ba5316f0f3f6146a05f5ed78147ec4cb7bfc4b3014fd6b05bd7809"
+      "bytes": 72754,
+      "sha256": "3b569eb3f6a45b0b8ba5ca20f5e70a158a8877cf672dc89749cf46fd251405b5"
     },
     "smfs-person-201": {
       "path": "assets/portraits/smfs-person-201.webp",
       "width": 768,
       "height": 768,
-      "bytes": 105272,
-      "sha256": "fe2377340abd91997a7285362b77686b9e966bdf8d667fcbc1b3eacea03e9679"
+      "bytes": 68092,
+      "sha256": "c00696a1240023b510165a06aaaee4cf36911b6ce8d29f2b4b62c4e44ea860b4"
     },
     "smfs-person-202": {
       "path": "assets/portraits/smfs-person-202.webp",
       "width": 768,
       "height": 768,
-      "bytes": 169558,
-      "sha256": "67150e09274ed4584c1799d4c2d1541d320e7708f1bc99596760e6ba5c4ea1a3"
+      "bytes": 73610,
+      "sha256": "3ca222eb27f59a5534840140a8852101cc2be2bd2ada0c79ed4bef709d2fab3c"
     },
     "smfs-person-203": {
       "path": "assets/portraits/smfs-person-203.webp",
       "width": 768,
       "height": 768,
-      "bytes": 120696,
-      "sha256": "0c4ae964e1d43048a4eced7c4f2475e1adf4f1b7f4bb5192a6d4b05d98a72de4"
+      "bytes": 59910,
+      "sha256": "f067a4fa662b7ec79e6ff591ee4bbb1889fa351d27dd4e8cd73bfc84bb3a16f4"
     },
     "smfs-person-204": {
       "path": "assets/portraits/smfs-person-204.webp",
       "width": 768,
       "height": 768,
-      "bytes": 119376,
-      "sha256": "ffa3443ae15503b8b02ce2cf94d4b72d2d6679463d09a1abae61d180fe0b4931"
+      "bytes": 99626,
+      "sha256": "596a6fac8c1ea1d9b9d98a59ad6cdb0904fb09512ce1cf29e187c7715b055b56"
     },
     "smfs-person-205": {
       "path": "assets/portraits/smfs-person-205.webp",
       "width": 768,
       "height": 768,
-      "bytes": 106046,
-      "sha256": "cf594cdb80044490fcc401a5533219e95cb640f9f1e96a8242b190e96529db2f"
+      "bytes": 76626,
+      "sha256": "1b9638dda937595df1954c9044b1e3a633e878b8f3321e92d9243f9e176f4717"
     },
     "smfs-person-206": {
       "path": "assets/portraits/smfs-person-206.webp",
       "width": 768,
       "height": 768,
-      "bytes": 96040,
-      "sha256": "4fe514e1a92afa89970e3d6abc4606a122d99f65667a558575df466dadf3705b"
+      "bytes": 73418,
+      "sha256": "4e50e7d554c728a8c083a2948332840cdfd8d7485c44f6f4ee1b30f8b721bcfe"
     },
     "smfs-person-207": {
       "path": "assets/portraits/smfs-person-207.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108462,
-      "sha256": "abafdc586f4642d36ea5d2d3be80f8b7c5ff12ca8a90d1895d73a62d209572d3"
+      "bytes": 77262,
+      "sha256": "746d0ef6715b677ad4fb1486b446091c885b14ce1b86b341619f7e2604cff40a"
     },
     "smfs-person-208": {
       "path": "assets/portraits/smfs-person-208.webp",
       "width": 768,
       "height": 768,
-      "bytes": 105238,
-      "sha256": "19529c7db769e65a850cd71c618710336c06ab2a3206c60e5c72c07b03985abe"
+      "bytes": 66632,
+      "sha256": "40aca0d84f6a2dc146b0279faab31ca7e0cde8e69cd9c780d0a9d98cd831ae34"
     },
     "smfs-person-209": {
       "path": "assets/portraits/smfs-person-209.webp",
       "width": 768,
       "height": 768,
-      "bytes": 87772,
-      "sha256": "0aa4b0cf0cb201997b8ba2124a9ef2c2dc97716be67f2c0444f8610477116464"
+      "bytes": 69402,
+      "sha256": "162cc0f080c4e7f8b7f93c3c0d24fb9b96da188ed857b093b958da1a03bf642a"
     },
     "smfs-person-210": {
       "path": "assets/portraits/smfs-person-210.webp",
       "width": 768,
       "height": 768,
-      "bytes": 161178,
-      "sha256": "96bf67e0718662d3613ffc0f4d0717704c7847d58526b27eddc19edebf2cb624"
+      "bytes": 75308,
+      "sha256": "496891763c9830e128af531ca97c44b16a2b325ce195a2c4e138bd73de93400e"
     },
     "smfs-person-211": {
       "path": "assets/portraits/smfs-person-211.webp",
       "width": 768,
       "height": 768,
-      "bytes": 107568,
-      "sha256": "f0010d61ba614ab5df7879cc9320feeb45dfb38b442833ee2614a3b770dad91e"
+      "bytes": 58308,
+      "sha256": "98458952d1a55ead674bd49d6e6945000b05291a1fbd516b2f67d65cfc9e5330"
     },
     "smfs-person-212": {
       "path": "assets/portraits/smfs-person-212.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93014,
-      "sha256": "16f28bf743b29d3e667563401b6807c070247a588113dcd93f26dca55dc6f415"
+      "bytes": 66168,
+      "sha256": "6f8aab4ce6bc95ae5a02b714be53b11a8eba328c8af2a4cbb1e1cf0919efc5df"
     },
     "smfs-person-213": {
       "path": "assets/portraits/smfs-person-213.webp",
       "width": 768,
       "height": 768,
-      "bytes": 96118,
-      "sha256": "6e65e4ee2435fc3fd34b0d9ef9cbf7e8b8791a14a6a6fa07aab10d1b2814505f"
+      "bytes": 79930,
+      "sha256": "1a7632dd28c83c538e90570471ec131dad1f6a50bcd6bc59766728fa16aa9518"
     },
     "smfs-person-214": {
       "path": "assets/portraits/smfs-person-214.webp",
       "width": 768,
       "height": 768,
-      "bytes": 107926,
-      "sha256": "eca0b0f6a9c1dd83930e81b3a169c0dddcee0091a57e5f9ab26d3175caadd9e4"
+      "bytes": 79570,
+      "sha256": "7a8d14047ad0203c5e55ef9638e0417f90665f74b523737d31551657b0de1c15"
     },
     "smfs-person-215": {
       "path": "assets/portraits/smfs-person-215.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118448,
-      "sha256": "095c8feed599d889436881f9d0178964025723210f982db77a8fad4dd87e23c6"
+      "bytes": 64522,
+      "sha256": "bedda8c7b3d5b70e5e0626e1ddf49940a38d321248e88dd2dfc95b68309bc023"
     },
     "smfs-person-216": {
       "path": "assets/portraits/smfs-person-216.webp",
       "width": 768,
       "height": 768,
-      "bytes": 160048,
-      "sha256": "e785f585e1054f0ea017789ec06d5470c7ef35a0ab54a43426008d5cd83f08cb"
+      "bytes": 78162,
+      "sha256": "3e3e093bd407d4cadb600afcb2ea82992b2953c32d254ccbf3f3626a3cc02cbb"
     },
     "smfs-person-217": {
       "path": "assets/portraits/smfs-person-217.webp",
       "width": 768,
       "height": 768,
-      "bytes": 148484,
-      "sha256": "647bf48333b03fc37629ada63dbb75aeb4a364f32419909847a33e61d103c4e5"
+      "bytes": 83036,
+      "sha256": "232d372a0dd3c4fc79320c7b74a90f3d2ecdb87910f5a2d6763920e6dc1a15ca"
     },
     "smfs-person-218": {
       "path": "assets/portraits/smfs-person-218.webp",
       "width": 768,
       "height": 768,
-      "bytes": 92420,
-      "sha256": "37a8dd462ae9d65fcd9bc58ae6dd9b8f00524484737ecd862f9bd79dd3097442"
+      "bytes": 71486,
+      "sha256": "9acf803df086a4f7d13d64272152e6924bdf1e6435e218ab9883a93dafee9cc6"
     },
     "smfs-person-219": {
       "path": "assets/portraits/smfs-person-219.webp",
       "width": 768,
       "height": 768,
-      "bytes": 130996,
-      "sha256": "49a728cfb03fd9e914b33f85115d30d0837e6982d3ef48eb3ee27bd8b9b567c4"
+      "bytes": 78422,
+      "sha256": "bc535665b12ce1dbc0b171a34dd9e2e330e22a0b8c8ba66e545f2be8e332c183"
     },
     "smfs-person-220": {
       "path": "assets/portraits/smfs-person-220.webp",
       "width": 768,
       "height": 768,
-      "bytes": 79068,
-      "sha256": "7a8b0162bc89943bb8622a370a28df8939d7b3d2755bd78eaa5c7eb52b1a4ba4"
+      "bytes": 78926,
+      "sha256": "f7896de5c674c83d6027791667a9a8d54fb03a4b5d062fe3026519ea9e3839bf"
     },
     "smfs-person-221": {
       "path": "assets/portraits/smfs-person-221.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104550,
-      "sha256": "0a5f767dec4ce51c83b0cc51f4e09f12c4ec8b2d444d92cf75ab99ec0dc6506f"
+      "bytes": 71768,
+      "sha256": "0e286539912d166ac54cb702cfac0f12a83c2e06e0ee718d9f47eb3e1604461a"
     },
     "smfs-person-222": {
       "path": "assets/portraits/smfs-person-222.webp",
       "width": 768,
       "height": 768,
-      "bytes": 91424,
-      "sha256": "b7f907ce21a6a3ea3860b366349f533065cd181d312ef30512433651f6bbae9e"
+      "bytes": 57308,
+      "sha256": "74bed57c258589d442d1f6e14f63ee756c35fedd6cd9e978bdb63bce23749212"
     },
     "smfs-person-223": {
       "path": "assets/portraits/smfs-person-223.webp",
       "width": 768,
       "height": 768,
-      "bytes": 90348,
-      "sha256": "de0ef59ef65372b23dcccb83346cb6949469c5a042a87c2e29717291a4372a76"
+      "bytes": 62824,
+      "sha256": "ce1077c4f46aa9ff21d1be0a25a53f801f0841bf2b36ac35ab3ac59384f18e5d"
     },
     "smfs-person-224": {
       "path": "assets/portraits/smfs-person-224.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93616,
-      "sha256": "84f8e9f4c42db85f37f7470db9ba4225b2183a976fec5572b6822e4486c335c6"
+      "bytes": 72726,
+      "sha256": "c8f72db56fc265c8b994bcb636f96a989c84c19ff282b03ced722cdb2730d48c"
     },
     "smfs-person-225": {
       "path": "assets/portraits/smfs-person-225.webp",
       "width": 768,
       "height": 768,
-      "bytes": 123214,
-      "sha256": "a8b1ef6d78a8a4fb9fbc251a5b614f9ce7d2312ad97e4598145d4f02dc06d9e9"
+      "bytes": 71398,
+      "sha256": "cf73f78e235d7cf48b06798794fa7d6d16918f7e1defc57b83e41bc0dbe5351a"
     },
     "smfs-person-226": {
       "path": "assets/portraits/smfs-person-226.webp",
       "width": 768,
       "height": 768,
-      "bytes": 74474,
-      "sha256": "2a0d7a91b68bb893de12c017abecc8ab496d68fe3771c3aff921e348ddd40503"
+      "bytes": 77844,
+      "sha256": "e8fd43ef23acca4de37b5d2286b53d4c71af32d8136c07d2cab4eba227481cb9"
     },
     "smfs-person-227": {
       "path": "assets/portraits/smfs-person-227.webp",
       "width": 768,
       "height": 768,
-      "bytes": 99726,
-      "sha256": "8b04fd8cb0659c1588a3eea81b72e39050b116bb055c726775a5296ee9758ec6"
+      "bytes": 62136,
+      "sha256": "8bcb450eaad09c2479e0765e9ac724de0e26ff043138b159a395960599f1cdfc"
     },
     "smfs-person-228": {
       "path": "assets/portraits/smfs-person-228.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118510,
-      "sha256": "e7b8053e29a8d9e53694f67b5bc0bfc6ee6f27359b1380233541970fc44d6de8"
+      "bytes": 62756,
+      "sha256": "ced1f65a84b3ad4c43cdc19706f8673e7eb6b79f4d8605fce7ca03080c4329b4"
     },
     "smfs-person-229": {
       "path": "assets/portraits/smfs-person-229.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93626,
-      "sha256": "a277961129ba78dd598a5a62ee31caa7e031c631e762a1fae6e7a89ab3c97c7e"
+      "bytes": 76028,
+      "sha256": "a9ab4002c40102facf1b3eff9a610082648ed449065c88e0357b6578219d9ea9"
     },
     "smfs-person-230": {
       "path": "assets/portraits/smfs-person-230.webp",
       "width": 768,
       "height": 768,
-      "bytes": 117222,
-      "sha256": "7d3ba67fd8dd4ff3fe11404e617ecb6e32699eff6b6fbf948ed2dbdff3d38533"
+      "bytes": 78292,
+      "sha256": "c6b4f507d773c24f540ad885e0dcdac7e8ad91d5194edb4806426a8b823fc55f"
     },
     "smfs-person-231": {
       "path": "assets/portraits/smfs-person-231.webp",
       "width": 768,
       "height": 768,
-      "bytes": 106166,
-      "sha256": "83f551756a832b5e183e9c4b376ccd6ba892be12ec3f27a0cd68ad888b048ea8"
+      "bytes": 62226,
+      "sha256": "6e1c43c6028243b9365fc8f372c1e331314d8853cd493d4ca4299d2526f16431"
     },
     "smfs-person-232": {
       "path": "assets/portraits/smfs-person-232.webp",
       "width": 768,
       "height": 768,
-      "bytes": 103990,
-      "sha256": "9e3064b6c63df2d1d0a86b1e6ac43cbb49467f6585dada42432d09fc79256a70"
+      "bytes": 74294,
+      "sha256": "95ea938ecd0e7e949505faa685452b01621fb4fa0cac19adc1099a266e302bdf"
     },
     "smfs-person-233": {
       "path": "assets/portraits/smfs-person-233.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118182,
-      "sha256": "7fd4908d70b76bbaf1b6a4e8c28c067c453c8e9440ff3bd927105690b8262a09"
+      "bytes": 65224,
+      "sha256": "b6f9afd7b0b546ccd06cc9a97e5dbf45b0a96e2a001258f41a4434171cad098c"
     },
     "smfs-person-234": {
       "path": "assets/portraits/smfs-person-234.webp",
       "width": 768,
       "height": 768,
-      "bytes": 103340,
-      "sha256": "082eaf3faac9c80f5208f960e35c1309733b61f44a5c98c7fc920495c00fe55b"
+      "bytes": 78158,
+      "sha256": "24eaed1f73be11912ae8f716144e78c2e73e223afc807ee996c6a4db59dbbf4a"
     },
     "smfs-person-235": {
       "path": "assets/portraits/smfs-person-235.webp",
       "width": 768,
       "height": 768,
-      "bytes": 72804,
-      "sha256": "ad3fe3436ea4e348edd28e8b879743e65c0e0b7f81bca48a7e648e6ee22a8342"
+      "bytes": 62196,
+      "sha256": "583ee24a9f8acd57ea215a35f41ef08ecf425477fef317c42738f763848103e6"
     },
     "smfs-person-236": {
       "path": "assets/portraits/smfs-person-236.webp",
       "width": 768,
       "height": 768,
-      "bytes": 105796,
-      "sha256": "f51d1d6a719244bccfe4829f905d95fab37590b1eca1d91c8e86054529c3316d"
+      "bytes": 77732,
+      "sha256": "3bad53ec70d029170b867bfd55a30d8356dd0eb891f5a858b1f247fe2f0ce853"
     },
     "smfs-person-237": {
       "path": "assets/portraits/smfs-person-237.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93686,
-      "sha256": "42db7cbcce1eb3b58c24ab5a97a61384dfb1de9489fc535f560dfcc721de9bd1"
+      "bytes": 76522,
+      "sha256": "7a7a8230f32608a1254259f0d2b27679c07c162fef1a71ec7a53128d962508c7"
     },
     "smfs-person-238": {
       "path": "assets/portraits/smfs-person-238.webp",
       "width": 768,
       "height": 768,
-      "bytes": 85532,
-      "sha256": "a775da4e4faa3bb469530baaf613da65f623faf6a605c9ff1373c9d16e67ed3f"
+      "bytes": 63866,
+      "sha256": "2779db2d3f05260b85f7e04b0385f489217df0f39aea3773ccd8ff24cc93c1b9"
     },
     "smfs-person-239": {
       "path": "assets/portraits/smfs-person-239.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118736,
-      "sha256": "13210b40658053457abb5d19a0169d9c6b44ad8721fbefe3542fcb2cb5b84d99"
+      "bytes": 87410,
+      "sha256": "f3c48dec628599654eb2d10c2dd87e138d570db7c31ac0299931764353bb3808"
     },
     "smfs-person-240": {
       "path": "assets/portraits/smfs-person-240.webp",
       "width": 768,
       "height": 768,
-      "bytes": 91552,
-      "sha256": "e1bb5bcb8be21cf921f49ea215a5b4ae5ceedce0e11ce589c59ca4c78ced6a6b"
+      "bytes": 76962,
+      "sha256": "50ead63567fd0ed7ba62716c4fc23fe9e662be49a1ef2807d054f074d50c64d4"
     },
     "smfs-person-241": {
       "path": "assets/portraits/smfs-person-241.webp",
       "width": 768,
       "height": 768,
-      "bytes": 119034,
-      "sha256": "b7d27acb168fe7d89bfaf69ecf262bb3661987f570b8151672c11e6e2b447728"
+      "bytes": 75062,
+      "sha256": "2b39d4c05a0c6324a010a28ba6435371ae87a84cbe72e91ae18498648b5a7fd1"
     },
     "smfs-person-242": {
       "path": "assets/portraits/smfs-person-242.webp",
       "width": 768,
       "height": 768,
-      "bytes": 114890,
-      "sha256": "6b7e1aa5db41e70766706ac205164170be0f509da1aad3a908c58ccb5108ec79"
+      "bytes": 73960,
+      "sha256": "086e27727c528ad239fabdd91922ff3ab837c0469acbacf9c49d6f33b1c4b9bf"
     },
     "smfs-person-243": {
       "path": "assets/portraits/smfs-person-243.webp",
       "width": 768,
       "height": 768,
-      "bytes": 134284,
-      "sha256": "0e2249cdaf432546838e9464b95dcc5c02be4846d8aa4046f89741132099f2ca"
+      "bytes": 69962,
+      "sha256": "c64a91f13a01a56031e7975fc4f4d378f1b498482b35fa0d409ee4d828d2f466"
     },
     "smfs-person-244": {
       "path": "assets/portraits/smfs-person-244.webp",
       "width": 768,
       "height": 768,
-      "bytes": 100776,
-      "sha256": "890d280374c881f661e2fe90c61396948b42dc6fc402595f861afee952c12895"
+      "bytes": 70862,
+      "sha256": "a93857dd01e9079d813dac9643977f455b97fba17c5f5d83ca4f7ecf87520497"
     },
     "smfs-person-245": {
       "path": "assets/portraits/smfs-person-245.webp",
       "width": 768,
       "height": 768,
-      "bytes": 124266,
-      "sha256": "f1650e7199d739cc5c00ec9c262fa14f5b06d8424386be82f9ac2456da0d840d"
+      "bytes": 60974,
+      "sha256": "b4176c05549a8b1b8f66a81d85b78f227304326c7f47322e1d5287dd25719e47"
     },
     "smfs-person-246": {
       "path": "assets/portraits/smfs-person-246.webp",
       "width": 768,
       "height": 768,
-      "bytes": 95736,
-      "sha256": "aa5df76871703d0fec6a4083dcb57350835197f43595e0423d3e84654cb70fae"
+      "bytes": 66996,
+      "sha256": "ceeaa122fc3ca4797ac62f895382deb9c5113705b537797badb3e99314c0c366"
     },
     "smfs-person-247": {
       "path": "assets/portraits/smfs-person-247.webp",
       "width": 768,
       "height": 768,
-      "bytes": 99472,
-      "sha256": "ba375cabf5063be2784634ba13b5374558cb4ba057494ea06a75fb982c6a2e67"
+      "bytes": 73456,
+      "sha256": "deb3aa317b0ae9eda8c7fcf2eb47ae7ddcc628a07698a9f16b809d4b67c77f39"
     },
     "smfs-person-248": {
       "path": "assets/portraits/smfs-person-248.webp",
       "width": 768,
       "height": 768,
-      "bytes": 85572,
-      "sha256": "3bbb9d0a808e3a147aa41e00e89afb41c19f1fa6b0b5ef4b681dcdf816f1a7ce"
+      "bytes": 65804,
+      "sha256": "c2317c381dc1491f814f3f5fe13e1cead748313eb0ca2798e7d9c30fbaa965e0"
     },
     "smfs-person-249": {
       "path": "assets/portraits/smfs-person-249.webp",
       "width": 768,
       "height": 768,
-      "bytes": 123772,
-      "sha256": "e64bcc41a263bc7fb3649c4e18053f81f34f465232c185bba599322d9efc5a73"
+      "bytes": 64298,
+      "sha256": "e056e329ef93cf7209a112942ff70a6e333ddbe9c9c794118bc4262c0741fd1c"
     },
     "smfs-person-250": {
       "path": "assets/portraits/smfs-person-250.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118110,
-      "sha256": "0417b7a79ee949b06b6af4ac19410f5bf3a19b09e73c27fd8eac54f3f3033f26"
+      "bytes": 74958,
+      "sha256": "65854859b89a28cfb5634e98b4044abc5890a55231ea056d9e0fc68cf198eba7"
     },
     "smfs-person-251": {
       "path": "assets/portraits/smfs-person-251.webp",
       "width": 768,
       "height": 768,
-      "bytes": 126882,
-      "sha256": "3aa485f8b47a141bc253be5552b25a20d6cb73ef0e4aa0df89436cb18579f54f"
+      "bytes": 56964,
+      "sha256": "02fa51920caf6fca4b883c4e849bb74e7d878f5dd4bbeecb31cfc62b2a15d8db"
     },
     "smfs-person-252": {
       "path": "assets/portraits/smfs-person-252.webp",
       "width": 768,
       "height": 768,
-      "bytes": 151294,
-      "sha256": "c639c268c4cb55ac4cc100aee3d31c9400caf269bf0ef36415481316b81b8dc0"
+      "bytes": 82552,
+      "sha256": "016a8be665e5a1fd5b2dc041dda817a47d12d1e4adc9f4e36f4acd61a38aae68"
     },
     "smfs-person-253": {
       "path": "assets/portraits/smfs-person-253.webp",
       "width": 768,
       "height": 768,
-      "bytes": 94216,
-      "sha256": "9ddc14b543d419a617a050efb3d73d3efb2365d5eb629bbcb2a6c3e01f0e493c"
+      "bytes": 62580,
+      "sha256": "2d242c6f62debb6487558a6cb3d2d82e1fbfee7b358c18c8bcdd26c82dc8f0b4"
     },
     "smfs-person-254": {
       "path": "assets/portraits/smfs-person-254.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118492,
-      "sha256": "17a85df319809806964ec1b1db1b677418514fdf0d6055ac15447344b378e2a7"
+      "bytes": 102266,
+      "sha256": "c4d74f1b3b5e5d8593749991426c12e80984cb4ac0ceb610115375a17ab0f355"
     },
     "smfs-person-255": {
       "path": "assets/portraits/smfs-person-255.webp",
       "width": 768,
       "height": 768,
-      "bytes": 120420,
-      "sha256": "c08356bc7d7b62e4fa83f4aa7dc49baa04b67821bef4a5b734d09a4fdd25b882"
+      "bytes": 68150,
+      "sha256": "b2a88d0e10c408ff9468d8cfb356fc2092521bd9b9fbf66f1d59f3fe47bda234"
     },
     "smfs-person-256": {
       "path": "assets/portraits/smfs-person-256.webp",
       "width": 768,
       "height": 768,
-      "bytes": 113936,
-      "sha256": "593906e3193127690e86fd1635a8b5916b3ac52d2a20b808fd6a4dab3f51d056"
+      "bytes": 58338,
+      "sha256": "b99e5c529cb18a972dd26161cde269fcb22e143cf562cba4f9fb8aae7b6c73ab"
     },
     "smfs-person-257": {
       "path": "assets/portraits/smfs-person-257.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93766,
-      "sha256": "1d862f591e55fc51a179c342b5865b0881680b2799fc8aaf3bfafd70f321509e"
+      "bytes": 67034,
+      "sha256": "e810f0b708607db5e783eb2429e661b7e9264a6a0ae1220e74e776248d840c48"
     },
     "smfs-person-258": {
       "path": "assets/portraits/smfs-person-258.webp",
       "width": 768,
       "height": 768,
-      "bytes": 103972,
-      "sha256": "3906e9cb8a5ac58fbb007bfdf222300743ccfb41ec00570dd14e82d68e00349c"
+      "bytes": 70954,
+      "sha256": "9b8b5021bd808cfde939d306881b75c0f91fd4ea2196cbed283e3c1cefb0df81"
     },
     "smfs-person-259": {
       "path": "assets/portraits/smfs-person-259.webp",
       "width": 768,
       "height": 768,
-      "bytes": 91162,
-      "sha256": "23f75ecbc90e20d5b401f8224a74b429372591ee18142acac2639e4e5e0cfd36"
+      "bytes": 62190,
+      "sha256": "00a4cec052af6da0f0ef8e9d4e62766dd52b0e1c811ecb73c2f2fed7763b50f4"
     },
     "smfs-person-260": {
       "path": "assets/portraits/smfs-person-260.webp",
       "width": 768,
       "height": 768,
-      "bytes": 73518,
-      "sha256": "a1a0556d7ca74c161104d9ac254443fe75cec14b827008355cb5aa88b118cb9a"
+      "bytes": 65144,
+      "sha256": "a36b15d10916c78dacaa0a625802c5964c35141e4759038710a2810f237fc487"
     },
     "smfs-person-261": {
       "path": "assets/portraits/smfs-person-261.webp",
       "width": 768,
       "height": 768,
-      "bytes": 84756,
-      "sha256": "f0fd28994ebc7bc3140b932163b00f03193db9c2df69cee085ad18ffa07055d7"
+      "bytes": 75170,
+      "sha256": "b794b77d2d179a82f75ef4698e890d4b848e12f22e6ca2c723ca3ad4ab6c740e"
     },
     "smfs-person-262": {
       "path": "assets/portraits/smfs-person-262.webp",
       "width": 768,
       "height": 768,
-      "bytes": 155814,
-      "sha256": "581073daad821495938023582159ee4489b6af3dfca4d67f71b052221303a3f3"
+      "bytes": 111138,
+      "sha256": "43c76e1cd06473535f894bb3864dc637877bbfdc94511071e60700446cb19067"
     },
     "smfs-person-263": {
       "path": "assets/portraits/smfs-person-263.webp",
       "width": 768,
       "height": 768,
-      "bytes": 136670,
-      "sha256": "f2882458cc45e9e9af0ced5d70d5c9ffb1ba57c6470fbc3b6672a956a2ee5b4c"
+      "bytes": 129472,
+      "sha256": "aac9ea9690dc9c25c89fcbccde92d5a64234ef86b2160364ac0104d88cb6c2e7"
     },
     "smfs-person-264": {
       "path": "assets/portraits/smfs-person-264.webp",
       "width": 768,
       "height": 768,
-      "bytes": 124738,
-      "sha256": "4c3a56469694a1a869b8294b16044bc56a7b4016490ff64de68d0c0141062ac5"
+      "bytes": 66580,
+      "sha256": "62141922d7b91d1249efdd5215e48cd030136654a3eda8f26f32e1057ab5d83d"
     },
     "smfs-person-265": {
       "path": "assets/portraits/smfs-person-265.webp",
       "width": 768,
       "height": 768,
-      "bytes": 117996,
-      "sha256": "08d82fccbb63e8e5873f964efb2e20e779064d7dc7addcfbb5f453b2c62edf0b"
+      "bytes": 62968,
+      "sha256": "20e53b0b8e746dcb784326d3124feb02a475cfd648528f8a393eb92da3a601fa"
     },
     "smfs-person-266": {
       "path": "assets/portraits/smfs-person-266.webp",
       "width": 768,
       "height": 768,
-      "bytes": 115330,
-      "sha256": "815fa67b605b282af1d614e84e2647a7903150784ae7ad9b0535315dc9f7d553"
+      "bytes": 94186,
+      "sha256": "4f16f597dc422212e3bb8a09810eccc4597638cd3bc9e94853d687c202dd78c1"
     },
     "smfs-person-267": {
       "path": "assets/portraits/smfs-person-267.webp",
       "width": 768,
       "height": 768,
-      "bytes": 116280,
-      "sha256": "86e44d8889ae0f09dcea3bcf5e42db6086d2aa5fa94ff5680e082143434c6e09"
+      "bytes": 124516,
+      "sha256": "ca2445b6150086420b0448ba2712ebe17d9fbb40d511c541aa2fa727720ea18b"
     },
     "smfs-person-268": {
       "path": "assets/portraits/smfs-person-268.webp",
       "width": 768,
       "height": 768,
-      "bytes": 91316,
-      "sha256": "791b7ba9225777eafbefd452fcf06c37dcfd4cdc972c122ac712e2d7e1b9db01"
+      "bytes": 73982,
+      "sha256": "fafb3cb02bdb47f97d4b92682b27aadf799ba69dd41c8ec149c12c95a3af1809"
     },
     "smfs-person-269": {
       "path": "assets/portraits/smfs-person-269.webp",
       "width": 768,
       "height": 768,
-      "bytes": 127204,
-      "sha256": "0489e43f3fa7e5e944622bb25c4685b250eefd66b112ff515281a0b2349c77e9"
+      "bytes": 64080,
+      "sha256": "68092352156d1d8ce209d667c01f72e4475592d4f61b8593584330f8913506fa"
     },
     "smfs-person-270": {
       "path": "assets/portraits/smfs-person-270.webp",
       "width": 768,
       "height": 768,
-      "bytes": 113386,
-      "sha256": "be17f3538b0d71c26b661597441f25b9f46a51a93345fb3e3497e23d95b06917"
+      "bytes": 65290,
+      "sha256": "cde8e0409ad4e3f4f458518b8f4c484da60e9cafd5e330204912363a7074f05f"
     },
     "smfs-person-271": {
       "path": "assets/portraits/smfs-person-271.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104272,
-      "sha256": "d3eac48df57418897fa58094d9c270966fd62301805dd0c166ea08972417c6a1"
+      "bytes": 68360,
+      "sha256": "e514e2e129a4fb9b10bf3915af2797e44ffe5542422dd028702e30d1b923663d"
     },
     "smfs-person-272": {
       "path": "assets/portraits/smfs-person-272.webp",
       "width": 768,
       "height": 768,
-      "bytes": 95338,
-      "sha256": "a41cde4a0c9678fa4016f4046e49c2fe8201e2d44eb03b9eef9d0e586d9f1c9e"
+      "bytes": 68600,
+      "sha256": "0e73bf204f4cf79fd11eef95d7aea36a94d49f4b5b6c787c897ef50c4abebdf3"
     },
     "smfs-person-273": {
       "path": "assets/portraits/smfs-person-273.webp",
       "width": 768,
       "height": 768,
-      "bytes": 106146,
-      "sha256": "503af1e842757313a688bad98e9728ff125f2529eb5142159867af905805a58a"
+      "bytes": 69510,
+      "sha256": "69915bed9a73b18b2726eb932ed3372796c63a41103fe7585a03dda6cd81bce4"
     },
     "smfs-person-274": {
       "path": "assets/portraits/smfs-person-274.webp",
       "width": 768,
       "height": 768,
-      "bytes": 80854,
-      "sha256": "83dfd6f9274746f5a086c6bb15f3e73bf48320847bdd769b1a1d76b075a66c88"
+      "bytes": 65748,
+      "sha256": "41e43dbcf6fd5dfba4685810466d52dc9b019cf969fe287291bd0ad8e9c144d1"
     },
     "smfs-person-275": {
       "path": "assets/portraits/smfs-person-275.webp",
       "width": 768,
       "height": 768,
-      "bytes": 165254,
-      "sha256": "cfbe222cd78818806f6a6a61d724eb694e97add0cd2dcbb85113cd5589eace9d"
+      "bytes": 81522,
+      "sha256": "870f5884381114deef87a6fba2dff0be9b7cdb209e6e0ab42f9945a00496cb07"
     },
     "smfs-person-276": {
       "path": "assets/portraits/smfs-person-276.webp",
       "width": 768,
       "height": 768,
-      "bytes": 114986,
-      "sha256": "9d023d9cb42b208787f6cdf9fc08ec8ec8d38c2212344ae44f34c18a6e8e4528"
+      "bytes": 68436,
+      "sha256": "1d0450a2509e5d35ee4c748da68e4bbfdcba0c4bd7246b962ac06134db35fd0e"
     },
     "smfs-person-277": {
       "path": "assets/portraits/smfs-person-277.webp",
       "width": 768,
       "height": 768,
-      "bytes": 132794,
-      "sha256": "b669df973701cb4225458135e3297d2624dbc61abe8f58bb1f0dc9c25e1f08fb"
+      "bytes": 93882,
+      "sha256": "acd3a6359ff28305717c045bd0a518ccdf9aef9d01d105b6f48633c0b371118c"
     },
     "smfs-person-278": {
       "path": "assets/portraits/smfs-person-278.webp",
       "width": 768,
       "height": 768,
-      "bytes": 112166,
-      "sha256": "029708816f495646bae7cf908a05ffc6b35976d8bd4e00e5181363bc24851268"
+      "bytes": 72546,
+      "sha256": "bd315facc4ca961288c05eaad8bcc7a1070bdbdc54bc90953df0d4fd12593c32"
     },
     "smfs-person-279": {
       "path": "assets/portraits/smfs-person-279.webp",
       "width": 768,
       "height": 768,
-      "bytes": 133976,
-      "sha256": "a51aae3bbc99b8bd8fd190ad9dfd47f4539251778702cbf614656af4ae0e678c"
+      "bytes": 71872,
+      "sha256": "81472c5e87810087758d402136997cc6677fb7c887c21a10aab03f7031c7a9e7"
     },
     "smfs-person-280": {
       "path": "assets/portraits/smfs-person-280.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118130,
-      "sha256": "2843fa50bb06e5d04a95f1e62d836f5fbf7290291525c97ad46bb972c5f55589"
+      "bytes": 68834,
+      "sha256": "119a972be968d2709d910a20ce1cb992e414a91722b577dfc341033d799e1cd4"
     },
     "smfs-person-281": {
       "path": "assets/portraits/smfs-person-281.webp",
       "width": 768,
       "height": 768,
-      "bytes": 126804,
-      "sha256": "607d430f1ec6c62decb5988917a6945a739b441a0f7c26e2f4c34eccfb209605"
+      "bytes": 65694,
+      "sha256": "da380957ca6066777eaf8fe3a2c8ad592441a5cf754bd6bf6ab2f2d0eb10484e"
     },
     "smfs-person-282": {
       "path": "assets/portraits/smfs-person-282.webp",
       "width": 768,
       "height": 768,
-      "bytes": 106500,
-      "sha256": "84156b11c89d0028dfe3508845afc52eb92f273ed783f2e8f2614d77a65c39ff"
+      "bytes": 79848,
+      "sha256": "a86393a5c679a9a83c5b8c433d833617e09d34515de4ccc34428f11570f3d924"
     },
     "smfs-person-283": {
       "path": "assets/portraits/smfs-person-283.webp",
       "width": 768,
       "height": 768,
-      "bytes": 111632,
-      "sha256": "9961225a88dcd8c42bb67b1d2c3b944eb5c4933b2a7dfd7a93205412250f5a32"
+      "bytes": 77760,
+      "sha256": "44835fdf440c49e73f1afd9804b1d960fd644e7af6bcc12c672509ae8e76f708"
     },
     "smfs-person-284": {
       "path": "assets/portraits/smfs-person-284.webp",
       "width": 768,
       "height": 768,
-      "bytes": 126200,
-      "sha256": "a513e6cf5c12f2bd4ea3edb681734663cd4811c9db5be61c906ef0bd338b5c02"
+      "bytes": 65904,
+      "sha256": "6bf12d6a94e8eaf334af8f98af6c08d767d8bb681af1a75489d00ed052e7a107"
     },
     "smfs-person-285": {
       "path": "assets/portraits/smfs-person-285.webp",
       "width": 768,
       "height": 768,
-      "bytes": 113252,
-      "sha256": "f686bf47d4dd1e580ee4f3a47357e611663be20f801c108e5d4e210a9a76628b"
+      "bytes": 73142,
+      "sha256": "75ea0615ea5ef0e17021dea957df40233998236ab9be1b97f99c95b98ad22346"
     },
     "smfs-person-286": {
       "path": "assets/portraits/smfs-person-286.webp",
       "width": 768,
       "height": 768,
-      "bytes": 157792,
-      "sha256": "c960e67721d302427dc43cdfaef6b3ce11d3c2beb871392d913e7f3cbe795117"
+      "bytes": 103568,
+      "sha256": "fed0837352032f95bca562d3094424c56c5a9d2dfb3dba122f867542e8a7baa8"
     },
     "smfs-person-287": {
       "path": "assets/portraits/smfs-person-287.webp",
       "width": 768,
       "height": 768,
-      "bytes": 147744,
-      "sha256": "f24590d852087fe2b54f85c45a65f76026b1fe960e2b44e6421680383904846a"
+      "bytes": 68820,
+      "sha256": "f61ab1e489b7401f59ec1ad5a65ee5f33221013b559a0504df4e5660546e3271"
     },
     "smfs-person-288": {
       "path": "assets/portraits/smfs-person-288.webp",
       "width": 768,
       "height": 768,
-      "bytes": 120248,
-      "sha256": "95945ba10d608fc5952bf596600de4b8524cd57aae0b0886ea7545f5518b5d09"
+      "bytes": 69346,
+      "sha256": "cf21d4994230716369135828da7c2877895eac90fc64c30d58b74b5f5fc8c718"
     },
     "smfs-person-289": {
       "path": "assets/portraits/smfs-person-289.webp",
       "width": 768,
       "height": 768,
-      "bytes": 72774,
-      "sha256": "c361b7352404da6678a31225c5e4a25c719504be8732269918908aecd7e293dc"
+      "bytes": 59848,
+      "sha256": "49a95bd0129dc5bfea34c9f5bcc0dbc63a0fd80d9f4d188ba85afa77da0502b9"
     },
     "smfs-person-290": {
       "path": "assets/portraits/smfs-person-290.webp",
       "width": 768,
       "height": 768,
-      "bytes": 144698,
-      "sha256": "b129ed6161cc6f90b58427df9aaed0d805e35951546c2b9f91fdaed7f01d1b6d"
+      "bytes": 95704,
+      "sha256": "4fa42fd023b91968e2b1a34cdb935b5c738fe120c70f83abb36bfa12e0a17be8"
     },
     "smfs-person-291": {
       "path": "assets/portraits/smfs-person-291.webp",
       "width": 768,
       "height": 768,
-      "bytes": 126384,
-      "sha256": "23372b93f5d1bd40584f7a422b5617752a8593483cc8139417e4aba1c42053f2"
+      "bytes": 72892,
+      "sha256": "aab62d502b4c504a61c6f1cb0462a0453614dfbe6473053c7eb814b0b7bd2232"
     },
     "smfs-person-292": {
       "path": "assets/portraits/smfs-person-292.webp",
       "width": 768,
       "height": 768,
-      "bytes": 110044,
-      "sha256": "0a895d7c37661f91bf62b42626a9dad085d071c4369068f6c077684974f6ea1b"
+      "bytes": 70818,
+      "sha256": "f552bbb163f1e98014cc93e23c65a973f5875bc760a603ce1655a5230804f2cd"
     },
     "smfs-person-293": {
       "path": "assets/portraits/smfs-person-293.webp",
       "width": 768,
       "height": 768,
-      "bytes": 120800,
-      "sha256": "9bd2c780c202367c2def635f7fd0a7841602a8f6c6fa95061fa3065813581385"
+      "bytes": 67328,
+      "sha256": "e2edc4a36b6218a750df01fd0a24c5216a027dde741238a83d765c976d1ecf55"
     },
     "smfs-person-294": {
       "path": "assets/portraits/smfs-person-294.webp",
       "width": 768,
       "height": 768,
-      "bytes": 97376,
-      "sha256": "16b78d3fc0f9a91e7a00c1000ed44f5159b19164c7d3577f257aab48acbb56dd"
+      "bytes": 63836,
+      "sha256": "95e35475af770f9fe6af70e72638784298ea9a4b78e513646161a0bf419d3efe"
     },
     "smfs-person-295": {
       "path": "assets/portraits/smfs-person-295.webp",
       "width": 768,
       "height": 768,
-      "bytes": 89146,
-      "sha256": "316abf75d1cd3cbdd155bd66caf3d78833f008b12a6952fd6fc01f8cafb47eca"
+      "bytes": 85934,
+      "sha256": "7bebbc8bc5be1c2b5107e383fde8f23a70e2c1ab199cbf54ff9e2092d986bfdd"
     },
     "smfs-person-296": {
       "path": "assets/portraits/smfs-person-296.webp",
       "width": 768,
       "height": 768,
-      "bytes": 134714,
-      "sha256": "dcf22a1b0b5a172f98a8188e10e99259d6395bc99e6fa18eb40298b5e9134ff0"
+      "bytes": 71360,
+      "sha256": "6683c5f20e36b5a1b96f6934ca35202ff3238ec45d6558ac797eb24df3699627"
     },
     "smfs-person-297": {
       "path": "assets/portraits/smfs-person-297.webp",
       "width": 768,
       "height": 768,
-      "bytes": 78492,
-      "sha256": "30447125975652cbf00c59c2f356010ebf756a1237bc055e4f9d42ebd01e5d7a"
+      "bytes": 83118,
+      "sha256": "9c6192cece95da862eeb148abf33dc0198546147763c7f7809967f69fdddc9c2"
     },
     "smfs-person-298": {
       "path": "assets/portraits/smfs-person-298.webp",
       "width": 768,
       "height": 768,
-      "bytes": 93610,
-      "sha256": "9e672c18475ab5d1d4ec04b2d4b846e81709bde114ed618a10d0628ae8370e84"
+      "bytes": 63732,
+      "sha256": "a61136712dcad1fb29ff1144539e65521a118172a59d0564a9ebae4fd9e63a60"
     },
     "smfs-person-299": {
       "path": "assets/portraits/smfs-person-299.webp",
       "width": 768,
       "height": 768,
-      "bytes": 133432,
-      "sha256": "507e7082c07a0d95b765cf46d9f397ff9a547bdaa5279abe81761aec87adaeca"
+      "bytes": 68328,
+      "sha256": "aac24eb746626598b3d45647c717836c2644e73e2b65356789ed4d95df4e14a8"
     },
     "smfs-person-300": {
       "path": "assets/portraits/smfs-person-300.webp",
       "width": 768,
       "height": 768,
-      "bytes": 180102,
-      "sha256": "3726b226d14cdf7b3cf096eb6b4a74de62a92067fe082663ab7ca0489165ebb4"
+      "bytes": 102242,
+      "sha256": "bdb4b2145a84058ae2719f7b31fdf64f8c446df18892053225d688e54997c2ef"
     },
     "smfs-person-301": {
       "path": "assets/portraits/smfs-person-301.webp",
       "width": 768,
       "height": 768,
-      "bytes": 105114,
-      "sha256": "dee5e108b827aa9c6ae447b76a77b244257b50b45da982ca706c10a4a1c4838d"
+      "bytes": 64052,
+      "sha256": "c0a6627d1757f208cd9b1efb6b54333684ba57a1ac2e608b8218ac92f0c8107b"
     },
     "smfs-person-302": {
       "path": "assets/portraits/smfs-person-302.webp",
       "width": 768,
       "height": 768,
-      "bytes": 129532,
-      "sha256": "37bc1c7d61863d8d57d0547d6060b996fcbcd800d8659e5bce63bccaeee5d3ff"
+      "bytes": 126080,
+      "sha256": "ba478f02562bf7e33cc763cbab2e714ef2c23a68087d9c31b372f9ea528071a9"
     },
     "smfs-person-303": {
       "path": "assets/portraits/smfs-person-303.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108660,
-      "sha256": "c53744698ca6166198a7f9fe7cd907623bebd25d25c2a18aa93061cda59a5e8a"
+      "bytes": 73158,
+      "sha256": "65c04189ec410cec2fb6cb13b61ea75b85e54cd82b36c79061a8b50e08a0e339"
     },
     "smfs-person-304": {
       "path": "assets/portraits/smfs-person-304.webp",
       "width": 768,
       "height": 768,
-      "bytes": 136412,
-      "sha256": "653c09c80b598a57f12316e6e70bda290da04420f5f814ee159476c6539e2624"
+      "bytes": 79078,
+      "sha256": "24e6dbb420fd7d3eb029f590173228b4b968758507cc352d69eaa1714a4e1077"
     },
     "smfs-person-305": {
       "path": "assets/portraits/smfs-person-305.webp",
       "width": 768,
       "height": 768,
-      "bytes": 123266,
-      "sha256": "b516510cb54578ac434d21f3f1d80982ef3e9c630e3f1b2aeaee723de6190704"
+      "bytes": 69980,
+      "sha256": "45d1b10b8cedf47da3cdbf0cb1ed36ff50ea0c849fe86a5be95fd5a2a6bfc37a"
     },
     "smfs-person-306": {
       "path": "assets/portraits/smfs-person-306.webp",
       "width": 768,
       "height": 768,
-      "bytes": 128630,
-      "sha256": "5758729a1cda6154d7543a9a978fe857917e119dbc6b3fed67d957d35a8e719c"
+      "bytes": 87364,
+      "sha256": "8f1532cdc9eb1c48f2b69748620a22a6074b11a86efa7774a9ca6001cdcc0eb5"
     },
     "smfs-person-307": {
       "path": "assets/portraits/smfs-person-307.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108786,
-      "sha256": "c11d3d9ea03e6f5f81fb17fba32056724b8e2761a233b6735495388131c584ba"
+      "bytes": 84192,
+      "sha256": "4e15e8a65191fad957daa9d11d554ef4374e4f1ae7dff4771db106f09842d352"
     },
     "smfs-person-308": {
       "path": "assets/portraits/smfs-person-308.webp",
       "width": 768,
       "height": 768,
-      "bytes": 87578,
-      "sha256": "79a9b17ebc521cfb8ca2fc880ab807269db4dd44445e2cbff653bd4918e0733f"
+      "bytes": 59302,
+      "sha256": "49290bb464ad76ad46c3d41aea8e7b4fff8aa8694471c2ac0c3ff8b17e39c1c6"
     },
     "smfs-person-309": {
       "path": "assets/portraits/smfs-person-309.webp",
       "width": 768,
       "height": 768,
-      "bytes": 80142,
-      "sha256": "8861c1b0f36e432d3cb32f88a44e7b7155b90c3dd9ebbe3bf481ffde8753501b"
+      "bytes": 73664,
+      "sha256": "10c5d4db439e0badcc947ccfd4e50b9eb11942668e1a94064a341e7e1c0577f8"
     },
     "smfs-person-310": {
       "path": "assets/portraits/smfs-person-310.webp",
       "width": 768,
       "height": 768,
-      "bytes": 86084,
-      "sha256": "9ad02f41051ebbfadc3c41fd885813b5c99ea89fbdc28ec14694d0eb915178a8"
+      "bytes": 71208,
+      "sha256": "2c3611a53702eb95c7615ae2be0be0a5330e555c05b205da2083ec85b65f812c"
     },
     "smfs-person-311": {
       "path": "assets/portraits/smfs-person-311.webp",
       "width": 768,
       "height": 768,
-      "bytes": 135660,
-      "sha256": "1d3c3c57faa9fd3d7fc3df784365945fadc5bd2830744934f9be60fd2879913c"
+      "bytes": 58460,
+      "sha256": "47b05478fd9d144f6b6570a2bad530b94da1766ec4dc11cc7b581150759be121"
     },
     "smfs-person-312": {
       "path": "assets/portraits/smfs-person-312.webp",
       "width": 768,
       "height": 768,
-      "bytes": 116794,
-      "sha256": "8275953cb572613af73c9a0ad07329af60c2ab10679b02d2a8c6c6c54b57d9f8"
+      "bytes": 67796,
+      "sha256": "336a6266668da4c6f74c11d8dc7019906427e78030faa35b87566663d60994d5"
     },
     "smfs-person-313": {
       "path": "assets/portraits/smfs-person-313.webp",
       "width": 768,
       "height": 768,
-      "bytes": 101192,
-      "sha256": "421710eb36dbecb7477da14ff51a78e756ad8e233bd1e84f19d7c75a60425db4"
+      "bytes": 65430,
+      "sha256": "f571e320bd1e1bc0883e6087db0507e97f211177614b99f2d953c3a24d27bc5c"
     },
     "smfs-person-314": {
       "path": "assets/portraits/smfs-person-314.webp",
       "width": 768,
       "height": 768,
-      "bytes": 138244,
-      "sha256": "75c8bee1c9325f4bb7cbc93d022ca52501565a5b27f5111969c668f3c6b24edc"
+      "bytes": 94298,
+      "sha256": "15276a957e963161d0d007e0689956c006a27bc8ad286ca06494f2198ef8a707"
     },
     "smfs-person-315": {
       "path": "assets/portraits/smfs-person-315.webp",
       "width": 768,
       "height": 768,
-      "bytes": 156672,
-      "sha256": "e15244d7f2ed366c5154ae61d1041ec10f7ab4fd6819b5378464f68c79315ae8"
+      "bytes": 72142,
+      "sha256": "f857c0f87ab5b3a804e7897b2b19e60de07fd182e39e6d687f3a513f421bb324"
     },
     "smfs-person-316": {
       "path": "assets/portraits/smfs-person-316.webp",
       "width": 768,
       "height": 768,
-      "bytes": 114304,
-      "sha256": "4d87ac3e5b3d8e7b11e3c9682b91e808fdf1c665833da32c2c67e2f96fefe602"
+      "bytes": 100048,
+      "sha256": "c86fb4ed9e22b00c300a64650e1694dd27afcd878cc6c717071f511ac8ec747a"
     },
     "smfs-person-317": {
       "path": "assets/portraits/smfs-person-317.webp",
       "width": 768,
       "height": 768,
-      "bytes": 96090,
-      "sha256": "37abb6843daad804fe215412dcc314bdad3acfa2b00a3f0da49e2db44f08b15a"
+      "bytes": 67924,
+      "sha256": "ef4384cbcf20f1297f9db81784b1a907a284211d75d3213229ed3037fe672c2f"
     },
     "smfs-person-318": {
       "path": "assets/portraits/smfs-person-318.webp",
       "width": 768,
       "height": 768,
-      "bytes": 142130,
-      "sha256": "9db1ccf692359033ebf9dfa2aa37d423196420dc1078917f93ebeeffe25974c0"
+      "bytes": 65314,
+      "sha256": "f1e8dab83eb1378e9f9fcf0559cc791edf671d0ff95ceac4c301685594d6153a"
     },
     "smfs-person-319": {
       "path": "assets/portraits/smfs-person-319.webp",
       "width": 768,
       "height": 768,
-      "bytes": 104850,
-      "sha256": "601b910331c2762d19aaa73a34e4ecee1470f3e6b5440cee0f8fc858fea3cf7d"
+      "bytes": 59252,
+      "sha256": "feccdcfb065a41ad9e127cc698cd3643b1981b14ef850d7ee4dd6a5e91079adc"
     },
     "smfs-person-320": {
       "path": "assets/portraits/smfs-person-320.webp",
       "width": 768,
       "height": 768,
-      "bytes": 130496,
-      "sha256": "a1506ab3de617bb803733351319374320f0a1a4c7c06af28747d9d40e460b195"
+      "bytes": 76902,
+      "sha256": "2ff9806d859baefc8cbe1a7d7e591aa87e42ceeb53e129b0ed0683d55d8bd278"
     },
     "smfs-person-321": {
       "path": "assets/portraits/smfs-person-321.webp",
       "width": 768,
       "height": 768,
-      "bytes": 102928,
-      "sha256": "45694e34fb78fd758f877c8365618ebb91e9755551a17a409e157ae5b6ac52a5"
+      "bytes": 84890,
+      "sha256": "181e41edbfd01f623f97b84c1faefa5f125e5e8cdc7ff71ddef623cd1ad0b0f5"
     },
     "smfs-person-322": {
       "path": "assets/portraits/smfs-person-322.webp",
       "width": 768,
       "height": 768,
-      "bytes": 165504,
-      "sha256": "ff3bc01e3c53a3b429d8f4245bf907ff1ae4b3b0b38e94f8422f76e9d34f0ead"
+      "bytes": 88986,
+      "sha256": "16bfb435f40386f6d31fc4b8125229cef22845c9f13738895adffec2513c5887"
     },
     "smfs-person-323": {
       "path": "assets/portraits/smfs-person-323.webp",
       "width": 768,
       "height": 768,
-      "bytes": 138046,
-      "sha256": "cf007765767ceaa243b0a7729647f64575229985cfd7ff9c7a40ffd4560cb6f1"
+      "bytes": 75814,
+      "sha256": "0688928bb4d1bd5bc26d46d113c5ba3586bd7ec85c2d1fc3df0d4672cd81baf2"
     },
     "smfs-person-324": {
       "path": "assets/portraits/smfs-person-324.webp",
       "width": 768,
       "height": 768,
-      "bytes": 107436,
-      "sha256": "bcbd82fe81a5a85aca089681ea34f82ef7cd7666c28d01f83d6b03ed42c934af"
+      "bytes": 57824,
+      "sha256": "733d8eb81486e6f764dc4be317d1e6678574ead10a95b3b00317bc2393933412"
     },
     "smfs-person-325": {
       "path": "assets/portraits/smfs-person-325.webp",
       "width": 768,
       "height": 768,
-      "bytes": 122120,
-      "sha256": "ee982badd915d4a014c4f83c0ca2c74a22da0bda91f0ec2bc081bef655fa682f"
+      "bytes": 84030,
+      "sha256": "bb9957cb3f99a5f3ed720c8b5ed9ad4ba860c29d8fbd4832c735f28c5e049d56"
     },
     "smfs-person-326": {
       "path": "assets/portraits/smfs-person-326.webp",
       "width": 768,
       "height": 768,
-      "bytes": 108916,
-      "sha256": "82ac245d890dba4e6181d8348d9a8f8f8e2de2dcd5c3becccb7b42eb29c3a4c6"
+      "bytes": 68900,
+      "sha256": "e6f1b71ede0c0472971f22adc9969e65ebb10653fdd4da61dc150f79e76fc2ad"
     },
     "smfs-person-327": {
       "path": "assets/portraits/smfs-person-327.webp",
       "width": 768,
       "height": 768,
-      "bytes": 117038,
-      "sha256": "156f2a7044e1a328dc3c23cf833fce12d2bdddc18014e2b61c97f73fd0aa8f88"
+      "bytes": 82042,
+      "sha256": "4b4e4d2109ad0c7103cbbade671cad89a44933ab931aa80aa4d90ae39f0e5a0b"
     },
     "smfs-person-328": {
       "path": "assets/portraits/smfs-person-328.webp",
       "width": 768,
       "height": 768,
-      "bytes": 116280,
-      "sha256": "4f0e212fe9cc04c58ebe6b793d2487561be65169d6b27c7f56257f5c8cf6423a"
+      "bytes": 65424,
+      "sha256": "62aeb34c2bf60ad7b08545925f7cb88639fdc4eb0ed0626308c5c5a91091f872"
     },
     "smfs-person-329": {
       "path": "assets/portraits/smfs-person-329.webp",
       "width": 768,
       "height": 768,
-      "bytes": 146852,
-      "sha256": "38d99fe00db74f0cc383d87a7704b6242e782f68b4e760eac1bdd2e66ba3cbae"
+      "bytes": 65742,
+      "sha256": "79fcbd921b8767997ba786b16da6aa7690453c494ace6f6f3a1c6cf384258e56"
     },
     "smfs-person-330": {
       "path": "assets/portraits/smfs-person-330.webp",
       "width": 768,
       "height": 768,
-      "bytes": 140290,
-      "sha256": "2246ba05589583fd48d58cbae80622a8a338bd3b34bafb2bdccfb02e495c017f"
+      "bytes": 92744,
+      "sha256": "b41bad3f47d5bcc9a2a46e7317c13c4dab2ad0042b70cbf93944fc3aef99a06c"
     },
     "smfs-person-333": {
       "path": "assets/portraits/smfs-person-333.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118260,
-      "sha256": "6ce91127c06b83e56aeefa943f4787d0f3d2ceb860e8038cd54cad47a82c56de"
+      "bytes": 77602,
+      "sha256": "ce710c3fbd0d8873242c58d7f1666b61e6eb8774182544b854ae0a963efc864b"
     },
     "smfs-person-334": {
       "path": "assets/portraits/smfs-person-334.webp",
       "width": 768,
       "height": 768,
-      "bytes": 85924,
-      "sha256": "dc68b9e32957babae421f464550884328ac76522b57eadf9a6d0153bdeff262b"
+      "bytes": 88784,
+      "sha256": "5f25e0b8ecf2c9a8bdc3c80fce75f1e5866864a3c9f4416fc3a85ffb59bee0c2"
     }
   }
 }
