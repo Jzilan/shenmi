@@ -2461,8 +2461,8 @@
       "path": "assets/portraits/smfs-person-012.webp",
       "width": 768,
       "height": 768,
-      "bytes": 115452,
-      "sha256": "c2707a88e4f7ff84ca5028776a0f0a2019e8eb673248109f38e0fdde3c750b4c"
+      "bytes": 163598,
+      "sha256": "b6f7f614ca5134ca2eb0e8ca6cfc14dd6e98019f91efb7ab0616a1b79a631f57"
     },
     "smfs-person-013": {
       "path": "assets/portraits/smfs-person-013.webp",
@@ -2489,8 +2489,8 @@
       "path": "assets/portraits/smfs-person-016.webp",
       "width": 768,
       "height": 768,
-      "bytes": 118316,
-      "sha256": "6527500819dac6a904badfb975c2507b6b280ccc234f31a2f7d4c455ec91bd4e"
+      "bytes": 111806,
+      "sha256": "f255bb2ed470cc4004fe2ff9d4aaa1ac672fc6de7c8d76f80fcb519ad86ac908"
     },
     "smfs-person-017": {
       "path": "assets/portraits/smfs-person-017.webp",
@@ -3350,8 +3350,8 @@
       "path": "assets/portraits/smfs-person-139.webp",
       "width": 768,
       "height": 768,
-      "bytes": 141808,
-      "sha256": "823ff52f4e4b916843a333c42a8a8668fd732b4e5ce3166bc5707f85dea41cb1"
+      "bytes": 104932,
+      "sha256": "5ae2c0821aedee7ab5c28baaa3dcdd2588ddb1c08d67c7faafdea95d2b0760d9"
     },
     "smfs-person-140": {
       "path": "assets/portraits/smfs-person-140.webp",
