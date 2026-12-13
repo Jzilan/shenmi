@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "assets": {
+    "eye-mobile": {
+      "mime": "video/mp4",
+      "path": "assets/opening/eye-mobile-8fbc742d01.mp4",
+      "bytes": 4849454,
+      "sha256": "8fbc742d01344173814407e531866bb8ca7a0c186db7d416b2e01b52fda9988c"
+    },
+    "eye-wide": {
+      "mime": "video/mp4",
+      "path": "assets/opening/eye-wide-d83b9df31d.mp4",
+      "bytes": 5706970,
+      "sha256": "d83b9df31d8e814635f5f437e2c86d16be96275951f0166a4ad06bc18082fe94"
+    },
+    "title-mobile": {
+      "mime": "video/mp4",
+      "path": "assets/opening/title-mobile-f125f6c432.mp4",
+      "bytes": 3101626,
+      "sha256": "f125f6c432fd8e202cc85f27d3b8681409e03aaed21b62af298d647b2a52edf9"
+    },
+    "title-wide": {
+      "mime": "video/mp4",
+      "path": "assets/opening/title-wide-d6585caca5.mp4",
+      "bytes": 4529324,
+      "sha256": "d6585caca5ea7d273c3783a0773bc373b11e81518536daf3414df65cb418dc38"
+    }
+  }
+}
